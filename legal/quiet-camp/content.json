@@ -8,7 +8,7 @@
     "languages": "Policy language",
     "toc": "On this page",
     "updated": "Last updated",
-    "date": "14 November 2026",
+    "date": "28 November 2026",
     "contact": "Privacy contact",
     "status": "",
     "noticeTitle": "",
@@ -46,19 +46,14 @@
         "Separate crash-report choice; Analytics consent does not enable uploads"
       ],
       [
-        "IP address, app/device/ad interactions, consent state and permitted identifiers",
-        "Google AdMob/UMP and providers in its privacy message",
-        "Advertising-data choices; banners, win breaks and voluntary hint videos in supported versions"
+        "IP address, approximate location inferred from IP, app/device details, ad activity, diagnostics, consent state and permitted identifiers",
+        "Google AdMob/UMP and providers named in the advertising privacy message",
+        "Ad delivery, measurement and fraud prevention. Optional videos can earn a hint token."
       ],
       [
         "Session credentials, their server-side hashes and pseudonymous abuse-prevention keys",
         "Device/browser; Cloudflare Workers and EU D1",
         "Necessary for requested sign-in and security; separate from Analytics"
-      ],
-      [
-        "Product and purchase-verification data",
-        "Google Play and verification backend, if activated",
-        "Real purchases are currently unavailable"
       ],
       [
         "Email address, message, attachments and correspondence metadata",
@@ -81,6 +76,7 @@
         "paragraphs": [
           "This policy covers the Android game Quiet Camp (com.quietcamp.game), its optional account service and correspondence. The first screens explain privacy and offer Google sign-in or local play. Continuing acknowledges this information; it is not consent to Analytics, crash reporting or advertising tracking. No age, date of birth or identity document is requested in this entry flow.",
           "The campaign has 100 levels. Attempts and retries are free: there is no lives counter or regeneration gate. Optional rewarded advertising provides one hint token, not permission to play. Refusing Analytics, crash reporting, account sign-in or an optional video does not block ordinary local play.",
+          "Quiet Camp is free to play. Advertising is the only current source of in-game monetization. The current game offers no Pro plan, subscriptions, or in-app purchases and does not collect payment details.",
           "For privacy controls, return to the main menu → Settings → Privacy. Settings during an active level are shorter and do not contain account/privacy controls. Newer versions may offer Analytics once after the first successful level; skipping or declining has no penalty. Available features depend on the installed version and service availability."
         ]
       },
@@ -102,7 +98,7 @@
           "Only Google is offered for new sign-in or linking. Facebook sign-in/linking is paused and no Facebook button is offered. Historical Facebook identifiers and sessions may remain to preserve an existing profile or handle verified deletion; contact the privacy address if that account cannot be accessed. Apple and X sign-in are not offered.",
           "Game credentials use Android Keystore-protected, backup-excluded storage where supported. Browser authentication state is memory-only; a necessary Secure, HttpOnly, SameSite=Strict cookie named __Host-qc_account lasts up to one hour and only its hash is stored in D1. Temporary browser handoffs last ten minutes; private game-session tokens are not placed in browser URLs. The restricted owner directory exposes minimal profile/account metadata for operation and support, not save contents or session tokens.",
           "Requested local/account functions rely on Article 6(1)(b) GDPR where contractual; proportionate security relies on Article 6(1)(f), and strictly necessary device storage on §25(2) TDDDG where applicable. Privacy receipts also support accountability obligations. Account processing does not authorize optional tracking. Cloudflare receives connection metadata; the service uses HMAC-derived IP keys and bounded request counters for abuse prevention, not gameplay statistics.",
-          "Real purchases are currently unavailable. A cloud save or Google sign-in does not grant Pro or create a purchase. In versions offering Pro, its stated benefits apply and advertising requests are suppressed. Historical developer-issued complimentary access is separate: supplied credentials are checked transiently, the password is not saved by the game or D1, and a hashed session token/access state is retained. No payment or Analytics consent is implied."
+          "For legacy credentials retained from earlier test versions, the developer may retain a hashed session token and access status to manage or revoke that access. The current game does not offer this sign-in method."
         ]
       },
       {
@@ -111,8 +107,8 @@
         "paragraphs": [
           "Google Analytics for Firebase is optional and off by default. If you allow it, the game sends bounded events about level starts/results, failed attempts, hints, active time, grouped UI choices, performance bands and permitted advertising/reward stages to help improve difficulty, controls and stability. The first-level invitation is not itself consent; play before consent is not buffered for later backfilling. Declining has no gameplay penalty or reward.",
           "The SDK can also process app-instance/installation and session identifiers, app/device/OS information and automatic engagement events. Network requests involve an IP address. These records can be pseudonymous personal data, not guaranteed anonymous statistics. Our game-event parameters do not include your email, name, Firebase account UID, save contents, GPS or raw touch recordings. See <a href=\"https://firebase.google.com/support/privacy\">Firebase privacy information</a>.",
-          "The basis for optional Analytics is separate consent under Article 6(1)(a) GDPR and, where required, §25(1) TDDDG. Change or withdraw it in the main menu → Settings → Privacy. The game stops creating authorized new Analytics events and requests collection-off and a local SDK reset. Previously created or transmitted events may appear later in provider reports; withdrawal does not retroactively erase them. If events appear to continue, contact the privacy address with the app version and approximate time. Advertising consent, Google sign-in and Pro never substitute for this Analytics choice.",
-          "No separate Firestore, Aptabase or developer aggregate-statistics endpoint is connected. Analytics consent does not enable one. In supported versions Firebase Remote Config can fetch bounded advertising-policy settings only while both Analytics and advertising permissions allow it and Pro is inactive; otherwise local defaults apply. Such a fetch involves Firebase technical installation/connection data, not an extra save upload."
+          "The basis for optional Analytics is separate consent under Article 6(1)(a) GDPR and, where required, §25(1) TDDDG. Change or withdraw it in the main menu → Settings → Privacy. The game stops creating authorized new Analytics events and requests collection-off and a local SDK reset. Previously created or transmitted events may appear later in provider reports; withdrawal does not retroactively erase them. If events appear to continue, contact the privacy address with the app version and approximate time. Advertising consent, Google sign-in never substitute for this Analytics choice.",
+          "No separate Firestore, Aptabase or developer aggregate-statistics endpoint is connected. Analytics consent does not enable one. In supported versions Firebase Remote Config can fetch bounded advertising-policy settings only while both Analytics and advertising permissions allow it; otherwise local defaults apply. Such a fetch involves Firebase technical installation/connection data, not an extra save upload."
         ]
       },
       {
@@ -127,10 +123,10 @@
         "id": "ads",
         "title": "Advertising and video rewards",
         "paragraphs": [
-          "Supported free versions can show a small gameplay banner and preloaded interstitial ads at a natural pause after the victory animation and before results. They are not attached to failure or Next/Continue and must not interrupt an active puzzle. Early-level protection, spacing and session/rolling limits apply. Pro suppresses requests. Rewarded videos are separately requested for one hint token; closing before earning the reward does not grant it. An unavailable ad does not block a free retry. Test versions can use Google sample ads; samples still involve Google processing. App-open ads are not used.",
-          "Google AdMob and providers named in the applicable privacy message can process IP address, app/device data, views/interactions, SDK diagnostics and permitted identifiers. Google UMP manages the advertising message and choices before an eligible request. The European message and relevant provider choices apply where required; formats and regional availability can differ. Privacy options are in the main menu when required. Closing or declining a purpose is not consent.",
+          "The game can show a small banner during gameplay and a preloaded full-screen ad at the break after a win animation and before the results. Ads are not shown on launch or when you fail or tap Next or Continue. Early levels are protected and frequency limits apply. You can choose to watch a video to earn one hint token. The reward is granted after the provider confirms it and the game saves it. You can keep playing and retrying for free if you skip a video or an ad is unavailable.",
+          "Google AdMob and the providers shown in the advertising privacy message may process your IP address, approximate location inferred from it, app and device details, ad impressions and interactions, diagnostics, and device or advertising identifiers where permitted. Google’s User Messaging Platform (UMP) collects and manages advertising choices. If a privacy options form is required, you can reopen it from Main menu → Settings → Privacy. Test builds can use Google sample ads, which still involve data processing by Google.",
           "Consent-based purposes rely on Article 6(1)(a) GDPR and, where required, §25(1) TDDDG. Necessary consent-management and proportionate security require their own applicable basis. Non-personalized or limited advertising is not automatically anonymous or exempt from device-access requirements. If no permitted mode is available, the request/display is skipped. There is no general privacy switch promising an ad-free game, but advertising choices never enable gameplay Analytics or crash uploads. Personalized advertising is currently disabled; a 13+ audience label is not proof of adulthood.",
-          "AdMob may maintain permitted ad-delivery, impression, fraud-prevention and revenue records separately from optional game Analytics. The absence of Analytics consent does not mean the advertising service receives no data for a permitted ad. See <a href=\"https://policies.google.com/technologies/ads\">Google advertising information</a>. A reward is granted only after the required callback and successful game-state save."
+          "Google may keep records of ad delivery, impressions, measurement, fraud prevention and revenue separately from optional game Analytics. Advertising can involve these data even if game Analytics is off. See <a href=\"https://policies.google.com/technologies/ads\">Google’s advertising privacy information</a> and <a href=\"https://developers.google.com/admob/android/privacy/play-data-disclosure\">the Google Mobile Ads SDK data disclosure</a>."
         ]
       },
       {
@@ -154,7 +150,7 @@
         "title": "Recipients and international processing",
         "paragraphs": [
           "Recipients are the developer, providers needed to handle correspondence and, when an online feature is available and enabled, the relevant Google entities and disclosed advertising providers. Firebase generally processes supported service data on the developer’s behalf; Google Analytics and advertising have service-specific terms and recipient roles. The developer does not sell player data.",
-          "Cloudflare, Inc. and its relevant service providers receive data for the complimentary-access API. Cloudflare processes hosted request content and database records on the developer’s instructions under the applicable service and data-processing terms; its own network/security processing is described in its privacy policy. The configured D1 database runs and stores its data in the European Union, with read replication disabled. This database setting does not restrict every Worker request, network-security record, support operation or other provider processing to the EU. Cloudflare’s global network can involve countries outside the EEA, including the United States. The applicable processing terms describe transfer safeguards, including standard contractual clauses for covered restricted transfers. See <a href=\"https://www.cloudflare.com/privacypolicy/\">Cloudflare privacy information</a>, its <a href=\"https://www.cloudflare.com/cloudflare-customer-dpa/\">Data Processing Addendum</a> and <a href=\"https://developers.cloudflare.com/d1/configuration/data-location/\">D1 data-location documentation</a>. The developer’s provider-contract and transfer assessments remain separate from this technical database setting.",
+          "Cloudflare, Inc. and its relevant service providers receive data for the account service and any retained legacy test access. Cloudflare processes hosted request content and database records on the developer’s instructions under the applicable service and data-processing terms; its own network/security processing is described in its privacy policy. The configured D1 database runs and stores its data in the European Union, with read replication disabled. This database setting does not restrict every Worker request, network-security record, support operation or other provider processing to the EU. Cloudflare’s global network can involve countries outside the EEA, including the United States. The applicable processing terms describe transfer safeguards, including standard contractual clauses for covered restricted transfers. See <a href=\"https://www.cloudflare.com/privacypolicy/\">Cloudflare privacy information</a>, its <a href=\"https://www.cloudflare.com/cloudflare-customer-dpa/\">Data Processing Addendum</a> and <a href=\"https://developers.cloudflare.com/d1/configuration/data-location/\">D1 data-location documentation</a>. The developer’s provider-contract and transfer assessments remain separate from this technical database setting.",
           "Google services and hosting can process data outside the EEA, including the United States. The applicable service terms describe recipient roles and transfer arrangements. Depending on the service and recipient, protection may use an adequacy decision for an eligible recipient or standard contractual clauses. No EEA-only storage is promised. You may ask the privacy contact for information about the safeguards relevant to your data.",
           "Provider information: <a href=\"https://firebase.google.com/support/privacy\">Firebase</a>, <a href=\"https://firebase.google.com/terms/data-processing-terms\">Firebase processing terms</a>, <a href=\"https://business.safety.google/adsprocessorterms/\">Google Ads processing terms</a> and <a href=\"https://business.safety.google/controllerterms/\">Google controller terms</a>. The game does not make solely automated decisions with legal or similarly significant effects. Any advertising targeting must follow the age restrictions and actual permitted choices described above.",
           "Optional accounts use Firebase Authentication and Google sign-in separately from game Analytics and crash reporting. Firebase states that Authentication operates in US data centers. EU D1 storage does not make authentication or all Cloudflare network processing EU-only. Historical provider identities can remain only for existing-account continuity and verified deletion; no new Facebook sign-in is offered."
@@ -164,7 +160,7 @@
         "id": "retention",
         "title": "Retention, withdrawal and deletion",
         "paragraphs": [
-          "Local saves and choices remain until you clear or replace them using game/device controls; uninstalling may leave platform backups or transferred copies. Local reset, cloud deletion, withdrawal and store cancellation have different effects. Clearing a local save does not erase provider-held data.",
+          "Local saves and choices remain until you clear or replace them using game/device controls; uninstalling may leave platform backups or transferred copies. Clearing a local save, deleting a cloud account and withdrawing consent are separate actions. Clearing a local save does not erase provider-held data.",
           "Cloud profile/progress remains until cloud-account deletion. Game account sessions have a maximum 90-day lifetime from issue, also bounded by 90 days since the last successful check. Legacy sessions present at the update use their prior check time as the initial baseline. Website sessions last up to one hour; login handoffs last ten minutes. Expired records are eligible for daily cleanup, so physical deletion can follow expiry later. Pseudonymous IP rate-limit windows last ten minutes and expired keys are removed during daily cleanup. These limits do not set Cloudflare’s separate network/security-log retention.",
           "Delete the cloud account through supported main-menu account controls or the <a href=\"https://oleksiy-havryliuk.de/quiet-camp/delete-account\">deletion guide</a>. Fresh identity proof and confirmation remove the active profile, cloud save, all game/web sessions and the game’s Firebase Authentication profile. Your Google account, local device saves and previously transmitted Analytics/ad records are separate. A minimal Firebase-UID deletion marker prevents recreation while provider cleanup is retried; after confirmed cleanup it becomes eligible for daily removal after 24 hours. If sign-in or deletion fails, contact the privacy address instead of sending passwords/tokens.",
           "D1 recovery history is not erased immediately with an active row. Cloudflare documents up to seven days on Free and 30 days on Paid plans; the applicable service plan controls the window. See <a href=\"https://developers.cloudflare.com/d1/reference/time-travel/\">D1 recovery information</a>. Provider backups, security records and necessary legal records have separate lifecycles.",
@@ -199,8 +195,8 @@
         ]
       }
     ],
-    "revision": "2026-11-14.public-policy-12-google-opt-in",
-    "dateISO": "2026-10-23"
+    "revision": "2026-11-28.public-policy-13-ads-only",
+    "dateISO": "2026-11-28"
   },
   "de": {
     "title": "Datenschutzerklärung",
@@ -211,7 +207,7 @@
     "languages": "Sprache der Erklärung",
     "toc": "In dieser Erklärung",
     "updated": "Zuletzt aktualisiert",
-    "date": "14. November 2026",
+    "date": "28. November 2026",
     "contact": "Datenschutzkontakt",
     "status": "",
     "noticeTitle": "",
@@ -249,19 +245,14 @@
         "Eigene Entscheidung; Analytics erlaubt keine Absturz-Uploads"
       ],
       [
-        "IP, App-/Geräte-/Werbeinteraktionen, Einwilligungsstatus und erlaubte Kennungen",
-        "Google AdMob/UMP und Anbieter in der Datenschutznachricht",
-        "Werbedatenauswahl; Banner, Gewinnpausen und freiwillige Hinweisvideos in unterstützten Versionen"
+        "IP-Adresse, daraus abgeleiteter ungefährer Standort, App-/Gerätedaten, Anzeigenaktivität, Diagnosedaten, Auswahl und zulässige Kennungen",
+        "Google AdMob/UMP und im Datenschutzhinweis zur Werbung genannte Anbieter",
+        "Anzeigenauslieferung, Messung und Betrugsprävention. Freiwillige Videos können einen Hinweis-Token gewähren."
       ],
       [
         "Sitzungsnachweise, serverseitige Hashes und pseudonyme Missbrauchsschutzschlüssel",
         "Gerät/Browser; Cloudflare Workers und EU-D1",
         "Für angeforderte Anmeldung und Sicherheit; getrennt von Analytics"
-      ],
-      [
-        "Produkt- und Kaufprüfdaten",
-        "Google Play und Prüfbackend, falls aktiviert",
-        "Echte Käufe sind derzeit nicht verfügbar"
       ],
       [
         "E-Mail-Adresse, Nachricht, Anhänge und Korrespondenzmetadaten",
@@ -284,6 +275,7 @@
         "paragraphs": [
           "Diese Erklärung gilt für das Android-Spiel Quiet Camp (com.quietcamp.game), den freiwilligen Kontodienst und Korrespondenz. Der Einstieg erklärt Datenschutz und bietet Google-Anmeldung oder lokales Spielen. Fortfahren bestätigt die Kenntnisnahme, nicht die Einwilligung in Analytics, Absturzberichte oder Werbetracking. Alter, Geburtsdatum oder Ausweis werden dabei nicht abgefragt.",
           "Die Kampagne umfasst 100 Level. Versuche und Wiederholungen sind kostenlos; es gibt keinen Lebenszähler und keine Regenerationssperre. Ein freiwilliges Werbevideo gewährt einen Hinweis-Token, keine Spielerlaubnis. Die Ablehnung von Analytics, Absturzberichten, Anmeldung oder Videos verhindert gewöhnliches lokales Spielen nicht.",
+          "Quiet Camp ist kostenlos spielbar. Das Spiel finanziert sich derzeit ausschließlich durch Werbung. Die aktuelle Version bietet weder Pro noch Abonnements oder In-App-Käufe an und erhebt keine Zahlungsdaten.",
           "Datenschutzentscheidungen: Hauptmenü → Einstellungen → Datenschutz. Die kürzeren Einstellungen eines laufenden Levels enthalten keine Konto-/Datenschutzsteuerung. Neuere Versionen können einmal nach dem ersten gewonnenen Level nach Analytics fragen; Überspringen und Ablehnen haben keinen Nachteil. Funktionen hängen von installierter Version und Dienstverfügbarkeit ab."
         ]
       },
@@ -305,7 +297,7 @@
           "Neue Anmeldung und Verknüpfung werden nur mit Google angeboten. Facebook-Anmeldung/-Verknüpfung ist ausgesetzt; es gibt keine Facebook-Schaltfläche. Frühere Facebook-Kennungen und Sitzungen können zur Erhaltung eines Profils oder überprüften Löschung bestehen bleiben. Bei fehlendem Zugang hilft die Datenschutzadresse. Apple und X werden nicht angeboten.",
           "Spielnachweise verwenden, soweit unterstützt, Android-Keystore-Schutz und von Backups ausgeschlossenen Speicher. Die Browser-Authentifizierung bleibt im Arbeitsspeicher; das notwendige Secure-, HttpOnly-, SameSite=Strict-Cookie __Host-qc_account gilt bis zu einer Stunde, D1 speichert nur seinen Hash. Temporäre Browser-Anmeldungen gelten zehn Minuten; private Spielsitzungstokens stehen nicht in Browser-URLs. Das eingeschränkte Betreiberverzeichnis zeigt minimale Profil-/Kontometadaten für Betrieb und Support, keine Spielstandinhalte oder Sitzungstokens.",
           "Angeforderte lokale/Kontofunktionen beruhen bei vertraglicher Grundlage auf Art. 6 Abs. 1 lit. b DSGVO; angemessene Sicherheit auf lit. f und notwendiger Gerätespeicher gegebenenfalls auf §25 Abs. 2 TDDDG. Datenschutznachweise dienen auch Rechenschaftspflichten. Kontofunktionen erlauben kein optionales Tracking. Cloudflare erhält Verbindungsmetadaten; HMAC-abgeleitete IP-Schlüssel und begrenzte Zähler schützen gegen Missbrauch, statt Spielstatistik zu erheben.",
-          "Echte Käufe sind derzeit nicht verfügbar. Cloud-Spielstand oder Google-Anmeldung gewähren kein Pro und erzeugen keinen Kauf. Versionen mit Pro bieten die angegebenen Vorteile und unterdrücken Werbeanfragen. Historischer kostenloser Zugang mit vom Entwickler ausgegebenen Nachweisen ist getrennt: Zugangsdaten werden vorübergehend geprüft, das Passwort wird weder im Spiel noch in D1 gespeichert; erhalten bleiben Token-Hash/Zugangszustand. Dies ist weder Zahlung noch Analytics-Einwilligung."
+          "Bei noch vorhandenen Zugangsdaten aus früheren Testversionen kann der Entwickler einen Sitzungstoken als Hash und den Zugangsstatus speichern, um den Zugang zu verwalten oder zu entziehen. Die aktuelle Version bietet diese Anmeldemethode nicht an."
         ]
       },
       {
@@ -314,8 +306,8 @@
         "paragraphs": [
           "Google Analytics for Firebase ist freiwillig und standardmäßig ausgeschaltet. Nach deiner Erlaubnis sendet das Spiel begrenzte Ereignisse zu Levelstart/-ergebnis, Fehlversuchen, Hinweisen, aktiver Zeit, gruppierten Oberflächenaktionen, Leistungsbereichen und erlaubten Werbe-/Belohnungsphasen. Damit werden Schwierigkeit, Bedienung und Stabilität verbessert. Die Einladung nach Level eins ist keine Einwilligung; Spielen vor der Erlaubnis wird nicht zur späteren Nachsendung gepuffert. Ablehnung bringt weder Nachteil noch Belohnung.",
           "Das SDK kann zusätzlich App-Instanz-/Installations- und Sitzungskennungen, App-/Geräte-/Betriebssystemdaten und automatische Aktivitätsereignisse verarbeiten. Netzwerkanfragen beinhalten eine IP-Adresse. Dies können pseudonyme personenbezogene Daten sein, keine garantiert anonymen Statistiken. Eigene Spielereignisparameter enthalten weder E-Mail, Namen, Firebase-Konto-UID, Spielstandinhalte, GPS noch rohe Berührungsaufzeichnungen. Siehe <a href=\"https://firebase.google.com/support/privacy\">Firebase-Datenschutzinformationen</a>.",
-          "Grundlage ist eine eigene Einwilligung nach Art. 6 Abs. 1 lit. a DSGVO und gegebenenfalls §25 Abs. 1 TDDDG. Ändern oder widerrufen: Hauptmenü → Einstellungen → Datenschutz. Das Spiel beendet neue autorisierte Analytics-Ereignisse und fordert deaktivierte Erfassung sowie einen lokalen SDK-Reset an. Zuvor erzeugte oder übertragene Ereignisse können später in Anbieterberichten erscheinen; der Widerruf löscht sie nicht rückwirkend. Falls Ereignisse weiterzugehen scheinen, melde Spielversion und ungefähre Zeit an die Datenschutzadresse. Werbeeinwilligung, Google-Anmeldung und Pro ersetzen diese Entscheidung nicht.",
-          "Ein separater Firestore-, Aptabase- oder Entwickler-Endpunkt für aggregierte Statistiken ist nicht verbunden. Analytics aktiviert keinen solchen Dienst. Unterstützte Versionen können über Firebase Remote Config begrenzte Werberichtlinien abrufen, nur bei erlaubter Analytics und Werbung sowie inaktivem Pro; sonst gelten lokale Vorgaben. Der Abruf verarbeitet technische Firebase-Installations-/Verbindungsdaten, keinen zusätzlichen Spielstandupload."
+          "Grundlage ist eine eigene Einwilligung nach Art. 6 Abs. 1 lit. a DSGVO und gegebenenfalls §25 Abs. 1 TDDDG. Ändern oder widerrufen: Hauptmenü → Einstellungen → Datenschutz. Das Spiel beendet neue autorisierte Analytics-Ereignisse und fordert deaktivierte Erfassung sowie einen lokalen SDK-Reset an. Zuvor erzeugte oder übertragene Ereignisse können später in Anbieterberichten erscheinen; der Widerruf löscht sie nicht rückwirkend. Falls Ereignisse weiterzugehen scheinen, melde Spielversion und ungefähre Zeit an die Datenschutzadresse. Werbeeinwilligung, Google-Anmeldung ersetzen diese Entscheidung nicht.",
+          "Ein separater Firestore-, Aptabase- oder Entwickler-Endpunkt für aggregierte Statistiken ist nicht verbunden. Analytics aktiviert keinen solchen Dienst. Unterstützte Versionen können über Firebase Remote Config begrenzte Werberichtlinien abrufen, nur bei erlaubter Analytics und Werbung; sonst gelten lokale Vorgaben. Der Abruf verarbeitet technische Firebase-Installations-/Verbindungsdaten, keinen zusätzlichen Spielstandupload."
         ]
       },
       {
@@ -330,10 +322,10 @@
         "id": "ads",
         "title": "Werbung und Videobelohnungen",
         "paragraphs": [
-          "Unterstützte kostenlose Versionen können kleine Spielbanner und vorgeladene Zwischenanzeigen in einer natürlichen Pause nach der Gewinnanimation und vor dem Ergebnis zeigen. Sie hängen nicht an Fehlschlag oder Weiter/Fortsetzen und sollen kein laufendes Rätsel unterbrechen. Frühe Level sind geschützt; Abstände sowie Sitzungs-/Zeitfenstergrenzen gelten. Pro unterdrückt Anfragen. Ein Video für einen Hinweis-Token wird gesondert von dir angefordert; vorzeitig schließen gewährt keine unverdiente Belohnung. Fehlende Werbung blockiert keinen kostenlosen neuen Versuch. Testversionen können Google-Testanzeigen verwenden, die ebenfalls Google-Datenverarbeitung beinhalten. App-Open-Anzeigen werden nicht verwendet.",
-          "Google AdMob und Anbieter der jeweiligen Datenschutznachricht können IP, App-/Gerätedaten, Ansichten/Interaktionen, SDK-Diagnose und erlaubte Kennungen verarbeiten. Google UMP verwaltet Werbenachricht und Auswahl vor einer zulässigen Anfrage. Soweit erforderlich gelten die europäische Nachricht und Anbieterauswahl; Formate und regionale Verfügbarkeit können abweichen. Erforderliche Werbeoptionen stehen im Hauptmenü bereit. Schließen oder Ablehnen ist keine Einwilligung.",
+          "Beim Spielen kann ein kleiner Banner erscheinen. Nach der Gewinnanimation kann in der Pause vor dem Ergebnis eine vorgeladene Vollbildanzeige erscheinen. Beim Start, nach einem Fehlschlag oder beim Antippen von „Weiter“ oder „Fortsetzen“ wird keine Werbung angezeigt. Frühe Level sind geschützt und die Häufigkeit ist begrenzt. Ein freiwilliges Werbevideo kann einen Hinweis-Token gewähren. Die Belohnung wird gutgeschrieben, sobald der Anbieter sie bestätigt und das Spiel sie speichert. Auch ohne Video oder verfügbare Anzeige kannst du kostenlos weiterspielen und Versuche wiederholen.",
+          "Google AdMob und die im Datenschutzhinweis zur Werbung genannten Anbieter können deine IP-Adresse, den daraus abgeleiteten ungefähren Standort, App- und Gerätedaten, Anzeigenaufrufe und Interaktionen, Diagnosedaten sowie zulässige Geräte- oder Werbekennungen verarbeiten. Googles User Messaging Platform (UMP) erfasst und verwaltet deine Werbeauswahl. Falls ein Formular für Datenschutzoptionen erforderlich ist, kannst du es unter Hauptmenü → Einstellungen → Datenschutz erneut öffnen. Testversionen können Google-Testanzeigen verwenden, bei denen Google ebenfalls Daten verarbeitet.",
           "Einwilligungsbasierte Zwecke beruhen auf Art. 6 Abs. 1 lit. a DSGVO und gegebenenfalls §25 Abs. 1 TDDDG. Notwendige Einwilligungsverwaltung und angemessene Sicherheit brauchen eine eigene anwendbare Grundlage. Nicht personalisierte oder begrenzte Werbung ist nicht automatisch anonym oder von Gerätezugriffsregeln befreit. Ohne zulässigen Modus entfällt Anfrage/Anzeige. Es gibt keinen allgemeinen Datenschutzschalter mit Werbefreiheitsversprechen; Werbeentscheidungen aktivieren niemals Analytics oder Absturz-Uploads. Personalisierte Werbung ist derzeit deaktiviert; die Zielgruppe 13+ beweist keine Volljährigkeit.",
-          "AdMob kann erlaubte Auslieferungs-, Impressions-, Betrugsschutz- und Umsatzaufzeichnungen getrennt von freiwilliger Spiel-Analytics führen. Fehlende Analytics-Einwilligung bedeutet nicht, dass ein Werbedienst für eine zulässige Anzeige keine Daten erhält. Siehe <a href=\"https://policies.google.com/technologies/ads\">Google-Werbeinformationen</a>. Eine Belohnung wird erst nach notwendiger Rückmeldung und erfolgreicher Spielstandspeicherung gewährt."
+          "Google kann Anzeigenauslieferung, Impressionen, Messung, Betrugsprävention und Umsätze getrennt von der freiwilligen Spiel-Analytics erfassen. Werbung kann diese Daten auch bei deaktivierter Spiel-Analytics verarbeiten. Siehe <a href=\"https://policies.google.com/technologies/ads?hl=de\">Googles Datenschutzinformationen zur Werbung</a> und <a href=\"https://developers.google.com/admob/android/privacy/play-data-disclosure?hl=de\">Googles Angaben zum Mobile Ads SDK</a>."
         ]
       },
       {
@@ -357,7 +349,7 @@
         "title": "Empfänger und internationale Verarbeitung",
         "paragraphs": [
           "Empfänger sind der Entwickler, für die Korrespondenz erforderliche Anbieter sowie bei verfügbarer und aktivierter Onlinefunktion die einschlägigen Google-Unternehmen und benannten Werbeanbieter. Firebase verarbeitet unterstützte Dienstdaten grundsätzlich im Auftrag des Entwicklers; für Google Analytics und Werbung gelten dienstspezifische Bedingungen und Empfängerrollen. Der Entwickler verkauft keine Spielerdaten.",
-          "Cloudflare, Inc. und die einschlägigen Dienstleister erhalten Daten für die API des kostenlosen Zugangs. Cloudflare verarbeitet gehostete Anfrageinhalte und Datenbankeinträge nach Weisung des Entwicklers gemäß den anwendbaren Dienst- und Datenverarbeitungsbedingungen; die eigene Netzwerk-/Sicherheitsverarbeitung beschreibt Cloudflare in seiner Datenschutzerklärung. Die konfigurierte D1-Datenbank wird innerhalb der Europäischen Union betrieben und speichert dort ihre Daten; Lesereplikation ist deaktiviert. Diese Datenbankeinstellung beschränkt nicht jede Worker-Anfrage, Netzwerk-Sicherheitsaufzeichnung, Supporttätigkeit oder sonstige Anbieterverarbeitung auf die EU. Cloudflares weltweites Netzwerk kann Länder außerhalb des EWR einschließlich der USA einbeziehen. Die einschlägigen Verarbeitungsbedingungen beschreiben Übermittlungsgarantien, einschließlich Standardvertragsklauseln für erfasste beschränkte Übermittlungen. Siehe <a href=\"https://www.cloudflare.com/privacypolicy/\">Cloudflares Datenschutzinformationen</a>, das <a href=\"https://www.cloudflare.com/cloudflare-customer-dpa/\">Data Processing Addendum</a> und die <a href=\"https://developers.cloudflare.com/d1/configuration/data-location/\">D1-Dokumentation zum Datenstandort</a>. Die Bewertung von Anbieterverträgen und internationalen Übermittlungen durch den Entwickler ist von dieser technischen Datenbankeinstellung zu unterscheiden.",
+          "Cloudflare, Inc. und die einschlägigen Dienstleister erhalten Daten für den Kontodienst und gegebenenfalls für fortbestehende Testzugänge. Cloudflare verarbeitet gehostete Anfrageinhalte und Datenbankeinträge nach Weisung des Entwicklers gemäß den anwendbaren Dienst- und Datenverarbeitungsbedingungen; die eigene Netzwerk-/Sicherheitsverarbeitung beschreibt Cloudflare in seiner Datenschutzerklärung. Die konfigurierte D1-Datenbank wird innerhalb der Europäischen Union betrieben und speichert dort ihre Daten; Lesereplikation ist deaktiviert. Diese Datenbankeinstellung beschränkt nicht jede Worker-Anfrage, Netzwerk-Sicherheitsaufzeichnung, Supporttätigkeit oder sonstige Anbieterverarbeitung auf die EU. Cloudflares weltweites Netzwerk kann Länder außerhalb des EWR einschließlich der USA einbeziehen. Die einschlägigen Verarbeitungsbedingungen beschreiben Übermittlungsgarantien, einschließlich Standardvertragsklauseln für erfasste beschränkte Übermittlungen. Siehe <a href=\"https://www.cloudflare.com/privacypolicy/\">Cloudflares Datenschutzinformationen</a>, das <a href=\"https://www.cloudflare.com/cloudflare-customer-dpa/\">Data Processing Addendum</a> und die <a href=\"https://developers.cloudflare.com/d1/configuration/data-location/\">D1-Dokumentation zum Datenstandort</a>. Die Bewertung von Anbieterverträgen und internationalen Übermittlungen durch den Entwickler ist von dieser technischen Datenbankeinstellung zu unterscheiden.",
           "Google-Dienste und Hosting können Daten außerhalb des EWR einschließlich der USA verarbeiten. Die geltenden Dienstbedingungen beschreiben Empfängerrollen und Übermittlungsregelungen. Je nach Dienst und Empfänger können Garantien auf einem Angemessenheitsbeschluss für berechtigte Empfänger oder Standardvertragsklauseln beruhen. Eine ausschließlich im EWR erfolgende Speicherung wird nicht zugesagt. Informationen zu den für Ihre Daten einschlägigen Garantien können Sie über die Datenschutzadresse anfordern.",
           "Anbieterinformationen: <a href=\"https://firebase.google.com/support/privacy\">Firebase</a>, <a href=\"https://firebase.google.com/terms/data-processing-terms\">Firebase-Verarbeitungsbedingungen</a>, <a href=\"https://business.safety.google/adsprocessorterms/\">Google-Ads-Verarbeitungsbedingungen</a> und <a href=\"https://business.safety.google/controllerterms/\">Google-Bedingungen für Verantwortliche</a>. Das Spiel trifft keine ausschließlich automatisierten Entscheidungen mit rechtlicher oder vergleichbar erheblicher Wirkung. Werbezielgruppen müssen die beschriebenen Altersgrenzen und tatsächlich zulässigen Entscheidungen beachten.",
           "Freiwillige Konten verwenden Firebase Authentication und Google-Anmeldung getrennt von Analytics und Absturzberichten. Laut Firebase läuft Authentication in US-Rechenzentren. EU-D1-Speicherung begrenzt weder Anmeldung noch sämtliche Cloudflare-Netzwerkverarbeitung auf die EU. Frühere Anbieteridentitäten können nur für bestehende Konten und überprüfte Löschung bestehen bleiben; neue Facebook-Anmeldung wird nicht angeboten."
@@ -367,7 +359,7 @@
         "id": "retention",
         "title": "Speicherung, Widerruf und Löschung",
         "paragraphs": [
-          "Lokale Spielstände und Entscheidungen bleiben bis zum Löschen/Ersetzen über Spiel-/Gerätesteuerung; Deinstallation kann Plattformsicherungen oder übertragene Kopien hinterlassen. Lokaler Reset, Cloud-Löschung, Widerruf und Store-Stornierung haben unterschiedliche Folgen. Ein lokaler Reset löscht keine Anbieterdaten.",
+          "Lokale Spielstände und Entscheidungen bleiben bis zum Löschen/Ersetzen über Spiel-/Gerätesteuerung; Deinstallation kann Plattformsicherungen oder übertragene Kopien hinterlassen. Das Löschen lokaler Spielstände, das Löschen des Cloud-Kontos und der Widerruf einer Einwilligung sind getrennte Vorgänge. Ein lokaler Reset löscht keine Anbieterdaten.",
           "Cloud-Profil/-Fortschritt bleibt bis zur Kontolöschung. Spielsitzungen gelten höchstens 90 Tage ab Ausstellung, zusätzlich begrenzt auf 90 Tage seit letzter erfolgreicher Prüfung. Bei zum Update vorhandenen Altsitzungen dient die vorige Prüfung als Ausgangspunkt. Websitesitzungen gelten bis zu einer Stunde, Anmeldeübergaben zehn Minuten. Abgelaufene Einträge werden täglich bereinigt; physisches Löschen kann später erfolgen. Pseudonyme IP-Limitfenster dauern zehn Minuten, abgelaufene Schlüssel werden täglich gelöscht. Diese Fristen bestimmen nicht Cloudflares getrennte Netzwerk-/Sicherheitsprotokolle.",
           "Cloud-Kontolöschung erfolgt über unterstützte Kontofunktionen im Hauptmenü oder die <a href=\"https://oleksiy-havryliuk.de/quiet-camp/delete-account/de\">Löschanleitung</a>. Frischer Identitätsnachweis und Bestätigung entfernen aktives Profil, Cloud-Spielstand, alle Spiel-/Websitzungen und das Firebase-Authentication-Profil des Spiels. Google-Konto, lokale Spielstände und frühere Analytics-/Werbedaten bleiben getrennt. Ein minimaler Firebase-UID-Löschmerker verhindert Neuerstellung während wiederholter Anbieterbereinigung; nach deren Bestätigung wird er nach 24 Stunden zur täglichen Löschung fällig. Bei fehlendem Zugang oder Löschfehler hilft die Datenschutzadresse; keine Passwörter/Tokens senden.",
           "D1-Wiederherstellungsverlauf verschwindet nicht gleichzeitig mit einer aktiven Zeile. Cloudflare nennt bis zu sieben Tage im Free- und 30 Tage im Paid-Tarif; maßgeblich ist der anwendbare Diensttarif. Siehe <a href=\"https://developers.cloudflare.com/d1/reference/time-travel/\">D1-Wiederherstellung</a>. Anbietersicherungen, Sicherheits- und notwendige gesetzliche Aufzeichnungen haben getrennte Lebenszyklen.",
@@ -402,8 +394,8 @@
         ]
       }
     ],
-    "revision": "2026-11-14.public-policy-12-google-opt-in",
-    "dateISO": "2026-10-23"
+    "revision": "2026-11-28.public-policy-13-ads-only",
+    "dateISO": "2026-11-28"
   },
   "uk": {
     "title": "Політика конфіденційності",
@@ -414,7 +406,7 @@
     "languages": "Мова політики",
     "toc": "У цьому документі",
     "updated": "Останнє оновлення",
-    "date": "14 листопада 2026 року",
+    "date": "28 листопада 2026 року",
     "contact": "Контакт із питань приватності",
     "status": "",
     "noticeTitle": "",
@@ -452,19 +444,14 @@
         "Окремий вибір щодо збоїв; згода Analytics не вмикає надсилання"
       ],
       [
-        "IP, дані застосунку/пристрою, рекламні взаємодії, стан згоди й дозволені ідентифікатори",
-        "Google AdMob/UMP і провайдери з повідомлення приватності",
-        "Рекламні налаштування; банери, паузи після перемоги й добровільні відеопідказки у підтримуваних версіях"
+        "IP-адреса, приблизне місцеперебування за IP, дані застосунку й пристрою, рекламна активність, діагностика, вибір і дозволені ідентифікатори",
+        "Google AdMob/UMP і постачальники з повідомлення про приватність реклами",
+        "Показ і вимірювання реклами, протидія шахрайству. Добровільний перегляд відео може дати жетон підказки."
       ],
       [
         "Облікові дані сесій, їхні серверні хеші й псевдонімні ключі захисту",
         "Пристрій/браузер; Cloudflare Workers і D1 у ЄС",
         "Потрібні для запитаного входу та безпеки; окремо від Analytics"
-      ],
-      [
-        "Дані продукту й перевірки покупки",
-        "Google Play і сервер перевірки, якщо буде активовано",
-        "Справжні покупки зараз недоступні"
       ],
       [
         "Email, повідомлення, вкладення й метадані листування",
@@ -487,6 +474,7 @@
         "paragraphs": [
           "Політика охоплює Android-гру Quiet Camp (com.quietcamp.game), добровільний сервіс акаунтів і листування. Перші екрани пояснюють приватність та пропонують Google-вхід або локальну гру. Продовження підтверджує ознайомлення, а не згоду на Analytics, звіти про збої чи рекламне відстеження. Цей початковий процес не запитує вік, дату народження або документ.",
           "Кампанія має 100 рівнів. Спроби й повторення безкоштовні: немає лічильника життів або очікування відновлення. Добровільне рекламне відео дає один жетон підказки, а не дозвіл грати. Відмова від Analytics, звітів, входу або відео не блокує звичайну локальну гру.",
+          "У Quiet Camp можна грати безкоштовно. Єдине джерело монетизації в грі зараз — реклама. У поточній версії немає Pro, підписок і внутрішньоігрових покупок. Гра не збирає платіжні реквізити.",
           "Щоб змінити приватність, поверніться в головне меню → Налаштування → Приватність. Налаштування активного рівня скорочені й не містять акаунта/приватності. Новіші версії можуть один раз запропонувати Analytics після першої перемоги; пропуск чи відмова не мають штрафу. Функції залежать від установленої версії та доступності сервісів."
         ]
       },
@@ -508,7 +496,7 @@
           "Для нового входу й прив’язки пропонується лише Google. Facebook-вхід/прив’язку призупинено, кнопки Facebook немає. Історичні Facebook-ідентифікатори й сесії можуть залишатися для збереження профілю або перевіреного видалення; якщо доступу немає, зверніться на адресу приватності. Apple та X не пропонуються.",
           "Облікові дані гри використовують захист Android Keystore та сховище, виключене з резервних копій, де це підтримується. Стан авторизації сторінки зберігається в пам’яті; необхідна cookie __Host-qc_account із Secure, HttpOnly, SameSite=Strict діє до однієї години, у D1 зберігається її хеш. Тимчасовий браузерний запит діє десять хвилин; приватні токени сесій гри не передаються в URL. Закритий каталог власника показує мінімальні дані профілю/акаунта для роботи й підтримки, а не вміст збережень чи токени.",
           "Запитані локальні функції й акаунт спираються на статтю 6(1)(b) GDPR за наявності договірної підстави; пропорційна безпека — на 6(1)(f), необхідне зберігання на пристрої — на §25(2) TDDDG, де застосовується. Квитанції приватності також забезпечують підзвітність. Акаунт не дозволяє необов’язкове відстеження. Cloudflare отримує мережеві метадані; HMAC-похідні IP-ключі й обмежені лічильники захищають від зловживань, а не збирають статистику гри.",
-          "Справжні покупки зараз недоступні. Хмарний прогрес або Google-вхід не надають Pro й не створюють покупку. У версіях із Pro діють зазначені переваги, рекламні запити вимикаються. Історичний безкоштовний доступ за виданими розробником реквізитами окремий: реквізити перевіряються тимчасово, пароль не зберігається грою чи D1, зберігається хеш токена/стан доступу. Це не оплата й не згода Analytics."
+          "Якщо з попередніх тестових версій залишилися дані доступу, розробник може зберігати хеш токена сесії та стан доступу для керування ним або відкликання. У поточній версії гри цей спосіб входу недоступний."
         ]
       },
       {
@@ -517,8 +505,8 @@
         "paragraphs": [
           "Google Analytics for Firebase добровільна й типово вимкнена. Після дозволу гра надсилає обмежені події про початок/результат рівня, невдалі спроби, підказки, активний час, узагальнені дії інтерфейсу, категорії продуктивності та дозволені етапи реклами/винагород. Це допомагає поліпшувати складність, керування й стабільність. Запрошення після першого рівня не є згодою; гра до дозволу не буферизується для пізнішого надсилання. За відмову немає штрафу чи винагороди.",
           "SDK також може обробляти ідентифікатори екземпляра/встановлення й сесії, дані застосунку/пристрою/ОС та автоматичні події активності. Мережеві запити передають IP. Це можуть бути псевдонімні персональні дані, а не гарантовано анонімна статистика. Наші параметри ігрових подій не містять email, імені, Firebase UID акаунта, вмісту збережень, GPS або сирих записів дотиків. Докладніше — <a href=\"https://firebase.google.com/support/privacy\">приватність Firebase</a>.",
-          "Підстава Analytics — окрема згода за статтею 6(1)(a) GDPR і, де потрібно, §25(1) TDDDG. Змінити чи відкликати її можна в головному меню → Налаштування → Приватність. Гра припиняє створення нових дозволених подій та запитує вимкнення збору й локальне скидання SDK. Раніше створені або передані події можуть з’явитися у звітах пізніше; відкликання їх заднім числом не видаляє. Якщо події, здається, продовжуються, повідомте версію гри та приблизний час на адресу приватності. Рекламна згода, Google-вхід і Pro не замінюють цього вибору.",
-          "Окремі Firestore, Aptabase чи сервер агрегованої статистики розробника не підключені. Згода Analytics їх не вмикає. У підтримуваних версіях Firebase Remote Config може отримувати обмежені рекламні налаштування лише за дозволених Analytics і реклами та без активного Pro; інакше діють локальні значення. Запит використовує технічні дані встановлення/з’єднання Firebase, а не додаткове завантаження збережень."
+          "Підстава Analytics — окрема згода за статтею 6(1)(a) GDPR і, де потрібно, §25(1) TDDDG. Змінити чи відкликати її можна в головному меню → Налаштування → Приватність. Гра припиняє створення нових дозволених подій та запитує вимкнення збору й локальне скидання SDK. Раніше створені або передані події можуть з’явитися у звітах пізніше; відкликання їх заднім числом не видаляє. Якщо події, здається, продовжуються, повідомте версію гри та приблизний час на адресу приватності. Рекламна згода, Google-вхід не замінюють цього вибору.",
+          "Окремі Firestore, Aptabase чи сервер агрегованої статистики розробника не підключені. Згода Analytics їх не вмикає. У підтримуваних версіях Firebase Remote Config може отримувати обмежені рекламні налаштування лише за дозволених Analytics і реклами; інакше діють локальні значення. Запит використовує технічні дані встановлення/з’єднання Firebase, а не додаткове завантаження збережень."
         ]
       },
       {
@@ -533,10 +521,10 @@
         "id": "ads",
         "title": "Реклама й відеовинагороди",
         "paragraphs": [
-          "Підтримувані безкоштовні версії можуть показувати невеликий банер під час гри й заздалегідь завантажену міжсторінкову рекламу на природній паузі після анімації перемоги та перед результатами. Вона не прив’язана до невдачі або «Далі/Продовжити» й не повинна переривати активну головоломку. Діють захист перших рівнів, інтервали й сесійні/ковзні ліміти. Pro вимикає запити. Відео за один жетон підказки запускаєте окремо ви; закриття до заробленої винагороди її не надає. Недоступна реклама не блокує повторну безкоштовну спробу. Тестові версії можуть використовувати зразки Google, які також передбачають обробку даних Google. Реклами під час відкриття застосунку немає.",
-          "Google AdMob і провайдери з відповідного повідомлення приватності можуть обробляти IP, дані застосунку/пристрою, покази/взаємодії, діагностику SDK й дозволені ідентифікатори. Google UMP керує рекламним повідомленням і вибором до дозволеного запиту. Де потрібно, застосовується європейське повідомлення й вибір провайдерів; формати та регіональна доступність можуть відрізнятися. Необхідні рекламні налаштування доступні з головного меню. Закриття чи відмова не дають згоди.",
+          "Під час гри може з’являтися невеликий банер. У паузі після анімації перемоги й перед результатами може з’явитися заздалегідь завантажена повноекранна реклама. Реклама не показується під час запуску, після невдачі або після натискання «Далі» чи «Продовжити». На перших рівнях діють обмеження, а частота показів лімітована. За добровільний перегляд відео можна отримати один жетон підказки. Винагороду зараховуємо після підтвердження від рекламного сервісу й збереження в грі. Грати та повторювати спроби можна безкоштовно, навіть якщо пропустити відео або реклама недоступна.",
+          "Google AdMob і постачальники, зазначені в повідомленні про приватність реклами, можуть обробляти IP-адресу, приблизне місцеперебування, визначене за IP, дані застосунку й пристрою, покази реклами та взаємодії з нею, діагностику й дозволені ідентифікатори пристрою або реклами. Google User Messaging Platform (UMP) збирає та зберігає ваші рекламні налаштування. Якщо для вас потрібна форма рекламних налаштувань, її можна знову відкрити через головне меню → Налаштування → Приватність. Тестові версії можуть показувати тестові оголошення Google, які також передбачають обробку даних Google.",
           "Обробка за згодою спирається на статтю 6(1)(a) GDPR і, де потрібно, §25(1) TDDDG. Необхідне керування згодою та пропорційна безпека мають власну застосовну підставу. Неперсоналізована чи обмежена реклама не є автоматично анонімною або звільненою від вимог доступу до пристрою. Якщо дозволеного режиму немає, запит/показ пропускається. Загальний перемикач приватності не обіцяє гру без реклами, але рекламний вибір ніколи не вмикає Analytics чи звіти. Персоналізована реклама зараз вимкнена; позначка 13+ не доводить повноліття.",
-          "AdMob може окремо від добровільної Analytics вести дозволені записи доставки, показів, захисту від шахрайства й доходу. Відсутність згоди Analytics не означає, що рекламний сервіс не отримує даних для дозволеної реклами. Докладніше — <a href=\"https://policies.google.com/technologies/ads\">інформація Google про рекламу</a>. Винагорода надається лише після потрібного callback та успішного збереження стану гри."
+          "Google може вести записи про доставку реклами, покази, вимірювання, протидію шахрайству та доходи окремо від добровільної ігрової аналітики. Рекламний сервіс може обробляти ці дані навіть із вимкненою ігровою аналітикою. Дивіться <a href=\"https://policies.google.com/technologies/ads?hl=uk\">інформацію Google про приватність реклами</a> та <a href=\"https://developers.google.com/admob/android/privacy/play-data-disclosure\">опис обробки даних Google Mobile Ads SDK</a>."
         ]
       },
       {
@@ -560,7 +548,7 @@
         "title": "Одержувачі й міжнародна обробка",
         "paragraphs": [
           "Одержувачі — розробник, потрібні для листування постачальники та, за доступності й увімкнення онлайн-функції, відповідні компанії Google і зазначені рекламні постачальники. Firebase загалом обробляє дані підтримуваних сервісів від імені розробника; Google Analytics і реклама мають власні умови й ролі одержувачів. Розробник не продає дані гравців.",
-          "Cloudflare, Inc. та відповідні постачальники її сервісів отримують дані API безоплатного доступу. Cloudflare обробляє вміст запитів і записи бази за вказівками розробника відповідно до застосовних умов сервісу й обробки даних; власну мережеву та безпекову обробку описує її політика приватності. Налаштована база D1 виконується й зберігає свої дані в Євросоюзі; реплікацію читання вимкнено. Це налаштування бази не обмежує територією ЄС кожен запит Worker, мережевий безпековий запис, операцію підтримки чи іншу обробку постачальника. Глобальна мережа Cloudflare може залучати країни поза ЄЕЗ, зокрема США. Застосовні умови обробки описують гарантії передачі, включно зі стандартними договірними положеннями для охоплених обмежених передач. Дивіться <a href=\"https://www.cloudflare.com/privacypolicy/\">політику Cloudflare</a>, <a href=\"https://www.cloudflare.com/cloudflare-customer-dpa/\">Data Processing Addendum</a> та <a href=\"https://developers.cloudflare.com/d1/configuration/data-location/\">документацію розміщення D1</a>. Оцінка розробником договорів із постачальником та міжнародних передач є окремою від цього технічного налаштування бази.",
+          "Cloudflare, Inc. та відповідні постачальники її сервісів отримують дані сервісу акаунтів і, за наявності, дані доступу з попередніх тестових версій. Cloudflare обробляє вміст запитів і записи бази за вказівками розробника відповідно до застосовних умов сервісу й обробки даних; власну мережеву та безпекову обробку описує її політика приватності. Налаштована база D1 виконується й зберігає свої дані в Євросоюзі; реплікацію читання вимкнено. Це налаштування бази не обмежує територією ЄС кожен запит Worker, мережевий безпековий запис, операцію підтримки чи іншу обробку постачальника. Глобальна мережа Cloudflare може залучати країни поза ЄЕЗ, зокрема США. Застосовні умови обробки описують гарантії передачі, включно зі стандартними договірними положеннями для охоплених обмежених передач. Дивіться <a href=\"https://www.cloudflare.com/privacypolicy/\">політику Cloudflare</a>, <a href=\"https://www.cloudflare.com/cloudflare-customer-dpa/\">Data Processing Addendum</a> та <a href=\"https://developers.cloudflare.com/d1/configuration/data-location/\">документацію розміщення D1</a>. Оцінка розробником договорів із постачальником та міжнародних передач є окремою від цього технічного налаштування бази.",
           "Сервіси Google й хостинг можуть обробляти дані поза ЄЕЗ, зокрема у США. Застосовні умови сервісів описують ролі одержувачів і правила передачі. Залежно від сервісу й одержувача захист може використовувати рішення про належний рівень захисту або стандартні договірні положення. Зберігання лише в ЄЕЗ не обіцяється. Інформацію про гарантії щодо ваших даних можна запитати за адресою приватності.",
           "Інформація постачальників: <a href=\"https://firebase.google.com/support/privacy\">Firebase</a>, <a href=\"https://firebase.google.com/terms/data-processing-terms\">умови обробки Firebase</a>, <a href=\"https://business.safety.google/adsprocessorterms/\">умови обробки Google Ads</a> та <a href=\"https://business.safety.google/controllerterms/\">умови контролерів Google</a>. Гра не приймає виключно автоматизованих рішень із юридичними або подібними істотними наслідками. Рекламне таргетування має дотримуватися описаних вікових обмежень і фактично дозволених виборів.",
           "Добровільні акаунти використовують Firebase Authentication і Google-вхід окремо від Analytics та збоїв. Firebase повідомляє, що Authentication працює в центрах даних США. D1 у ЄС не робить авторизацію чи всю мережеву обробку Cloudflare виключно європейською. Історичні ідентичності провайдерів можуть залишатися лише для роботи існуючих акаунтів і перевіреного видалення; новий Facebook-вхід не пропонується."
@@ -570,7 +558,7 @@
         "id": "retention",
         "title": "Зберігання, відкликання й видалення",
         "paragraphs": [
-          "Локальні збереження й вибір залишаються до очищення або заміни засобами гри/пристрою; після видалення застосунку можуть залишитися резервні чи перенесені копії платформи. Локальне скидання, видалення хмари, відкликання згоди й скасування покупки мають різні наслідки. Очищення збереження не видаляє даних у провайдерів.",
+          "Локальні збереження й вибір залишаються до очищення або заміни засобами гри/пристрою; після видалення застосунку можуть залишитися резервні чи перенесені копії платформи. Очищення локальних збережень, видалення хмарного акаунта й відкликання згоди — окремі дії. Очищення збереження не видаляє даних у провайдерів.",
           "Хмарний профіль/прогрес зберігається до видалення акаунта. Сесії акаунта гри мають максимальний строк 90 днів від видачі, також не більше 90 днів після останньої успішної перевірки. Для старих сесій на момент оновлення початковою межею є попередня перевірка. Сесія сайту діє до години; запит входу — десять хвилин. Прострочені записи підлягають щоденному очищенню, тому фізичне видалення може відбутися пізніше. Псевдонімні IP-ліміти мають десятихвилинні вікна, прострочені ключі очищуються щодня. Це не строки окремих мережевих/безпекових журналів Cloudflare.",
           "Видалення хмарного акаунта доступне через підтримувані елементи акаунта в головному меню або <a href=\"https://oleksiy-havryliuk.de/quiet-camp/delete-account/uk\">інструкцію видалення</a>. Після свіжого підтвердження особи й дії видаляються активний профіль, хмарний прогрес, усі сесії гри/сайту та профіль гри Firebase Authentication. Google-акаунт, локальні збереження й раніше передані Analytics/рекламні записи окремі. Мінімальна позначка Firebase UID захищає від повторного створення під час повторних спроб очищення провайдера; після його підтвердження вона підлягає щоденному видаленню через 24 години. Якщо вхід чи видалення не працюють, зверніться на адресу приватності без паролів/токенів.",
           "Історія відновлення D1 не очищується одночасно з активним рядком. Cloudflare описує до семи днів на Free і 30 днів на Paid; вікно визначає застосовний тариф. Див. <a href=\"https://developers.cloudflare.com/d1/reference/time-travel/\">відновлення D1</a>. Резервні копії провайдерів, безпекові й необхідні законодавчі записи мають окремий життєвий цикл.",
@@ -605,7 +593,7 @@
         ]
       }
     ],
-    "revision": "2026-11-14.public-policy-12-google-opt-in",
-    "dateISO": "2026-10-23"
+    "revision": "2026-11-28.public-policy-13-ads-only",
+    "dateISO": "2026-11-28"
   }
 }
