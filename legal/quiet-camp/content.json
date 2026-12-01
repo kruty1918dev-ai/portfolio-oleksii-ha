@@ -125,7 +125,7 @@
         "paragraphs": [
           "The game can show a small banner during gameplay and a preloaded full-screen ad at the break after a win animation and before the results. Ads are not shown on launch or when you fail or tap Next or Continue. Early levels are protected and frequency limits apply. You can choose to watch a video to earn one hint token. The reward is granted after the provider confirms it and the game saves it. You can keep playing and retrying for free if you skip a video or an ad is unavailable.",
           "Google AdMob and the providers shown in the advertising privacy message may process your IP address, approximate location inferred from it, app and device details, ad impressions and interactions, diagnostics, and device or advertising identifiers where permitted. Google’s User Messaging Platform (UMP) collects and manages advertising choices. If a privacy options form is required, you can reopen it from Main menu → Settings → Privacy. Test builds can use Google sample ads, which still involve data processing by Google.",
-          "Consent-based purposes rely on Article 6(1)(a) GDPR and, where required, §25(1) TDDDG. Necessary consent-management and proportionate security require their own applicable basis. Non-personalized or limited advertising is not automatically anonymous or exempt from device-access requirements. If no permitted mode is available, the request/display is skipped. There is no general privacy switch promising an ad-free game, but advertising choices never enable gameplay Analytics or crash uploads. Personalized advertising stays off unless you allow it in the advertising privacy message, and you can revisit that choice at any time. A 13+ audience label is not proof of adulthood.",
+          "Consent-based purposes rely on Article 6(1)(a) GDPR and, where required, §25(1) TDDDG. Necessary consent-management and proportionate security require their own applicable basis. Non-personalized or limited advertising is not automatically anonymous or exempt from device-access requirements. If no permitted mode is available, the request/display is skipped. There is no general privacy switch promising an ad-free game, but advertising choices never enable gameplay Analytics or crash uploads. Personalized advertising is currently disabled. If a future version offers it, it will follow your choice in the advertising privacy message, which you can revisit at any time. A 13+ audience label is not proof of adulthood.",
           "Google may keep records of ad delivery, impressions, measurement, fraud prevention and revenue separately from optional game Analytics. Advertising can involve these data even if game Analytics is off. See <a href=\"https://policies.google.com/technologies/ads\">Google’s advertising privacy information</a> and <a href=\"https://developers.google.com/admob/android/privacy/play-data-disclosure\">the Google Mobile Ads SDK data disclosure</a>."
         ]
       },
@@ -195,7 +195,7 @@
         ]
       }
     ],
-    "revision": "2026-12-01.public-policy-14-ads-only",
+    "revision": "2026-12-01.public-policy-15-ads-only",
     "dateISO": "2026-12-01"
   },
   "de": {
@@ -324,7 +324,7 @@
         "paragraphs": [
           "Beim Spielen kann ein kleiner Banner erscheinen. Nach der Gewinnanimation kann in der Pause vor dem Ergebnis eine vorgeladene Vollbildanzeige erscheinen. Beim Start, nach einem Fehlschlag oder beim Antippen von „Weiter“ oder „Fortsetzen“ wird keine Werbung angezeigt. Frühe Level sind geschützt und die Häufigkeit ist begrenzt. Ein freiwilliges Werbevideo kann einen Hinweis-Token gewähren. Die Belohnung wird gutgeschrieben, sobald der Anbieter sie bestätigt und das Spiel sie speichert. Auch ohne Video oder verfügbare Anzeige kannst du kostenlos weiterspielen und Versuche wiederholen.",
           "Google AdMob und die im Datenschutzhinweis zur Werbung genannten Anbieter können deine IP-Adresse, den daraus abgeleiteten ungefähren Standort, App- und Gerätedaten, Anzeigenaufrufe und Interaktionen, Diagnosedaten sowie zulässige Geräte- oder Werbekennungen verarbeiten. Googles User Messaging Platform (UMP) erfasst und verwaltet deine Werbeauswahl. Falls ein Formular für Datenschutzoptionen erforderlich ist, kannst du es unter Hauptmenü → Einstellungen → Datenschutz erneut öffnen. Testversionen können Google-Testanzeigen verwenden, bei denen Google ebenfalls Daten verarbeitet.",
-          "Einwilligungsbasierte Zwecke beruhen auf Art. 6 Abs. 1 lit. a DSGVO und gegebenenfalls §25 Abs. 1 TDDDG. Notwendige Einwilligungsverwaltung und angemessene Sicherheit brauchen eine eigene anwendbare Grundlage. Nicht personalisierte oder begrenzte Werbung ist nicht automatisch anonym oder von Gerätezugriffsregeln befreit. Ohne zulässigen Modus entfällt Anfrage/Anzeige. Es gibt keinen allgemeinen Datenschutzschalter mit Werbefreiheitsversprechen; Werbeentscheidungen aktivieren niemals Analytics oder Absturz-Uploads. Personalisierte Werbung bleibt deaktiviert, sofern Sie sie nicht in der Werbe-Datenschutzmitteilung erlauben; diese Entscheidung können Sie jederzeit erneut aufrufen. Die Zielgruppe 13+ beweist keine Volljährigkeit.",
+          "Einwilligungsbasierte Zwecke beruhen auf Art. 6 Abs. 1 lit. a DSGVO und gegebenenfalls §25 Abs. 1 TDDDG. Notwendige Einwilligungsverwaltung und angemessene Sicherheit brauchen eine eigene anwendbare Grundlage. Nicht personalisierte oder begrenzte Werbung ist nicht automatisch anonym oder von Gerätezugriffsregeln befreit. Ohne zulässigen Modus entfällt Anfrage/Anzeige. Es gibt keinen allgemeinen Datenschutzschalter mit Werbefreiheitsversprechen; Werbeentscheidungen aktivieren niemals Analytics oder Absturz-Uploads. Personalisierte Werbung ist derzeit deaktiviert. Sollte eine künftige Version sie anbieten, richtet sie sich nach Ihrer Entscheidung in der Werbe-Datenschutzmitteilung, die Sie jederzeit erneut aufrufen können. Die Zielgruppe 13+ beweist keine Volljährigkeit.",
           "Google kann Anzeigenauslieferung, Impressionen, Messung, Betrugsprävention und Umsätze getrennt von der freiwilligen Spiel-Analytics erfassen. Werbung kann diese Daten auch bei deaktivierter Spiel-Analytics verarbeiten. Siehe <a href=\"https://policies.google.com/technologies/ads?hl=de\">Googles Datenschutzinformationen zur Werbung</a> und <a href=\"https://developers.google.com/admob/android/privacy/play-data-disclosure?hl=de\">Googles Angaben zum Mobile Ads SDK</a>."
         ]
       },
@@ -394,7 +394,7 @@
         ]
       }
     ],
-    "revision": "2026-12-01.public-policy-14-ads-only",
+    "revision": "2026-12-01.public-policy-15-ads-only",
     "dateISO": "2026-12-01"
   },
   "uk": {
@@ -523,7 +523,7 @@
         "paragraphs": [
           "Під час гри може з’являтися невеликий банер. У паузі після анімації перемоги й перед результатами може з’явитися заздалегідь завантажена повноекранна реклама. Реклама не показується під час запуску, після невдачі або після натискання «Далі» чи «Продовжити». На перших рівнях діють обмеження, а частота показів лімітована. За добровільний перегляд відео можна отримати один жетон підказки. Винагороду зараховуємо після підтвердження від рекламного сервісу й збереження в грі. Грати та повторювати спроби можна безкоштовно, навіть якщо пропустити відео або реклама недоступна.",
           "Google AdMob і постачальники, зазначені в повідомленні про приватність реклами, можуть обробляти IP-адресу, приблизне місцеперебування, визначене за IP, дані застосунку й пристрою, покази реклами та взаємодії з нею, діагностику й дозволені ідентифікатори пристрою або реклами. Google User Messaging Platform (UMP) збирає та зберігає ваші рекламні налаштування. Якщо для вас потрібна форма рекламних налаштувань, її можна знову відкрити через головне меню → Налаштування → Приватність. Тестові версії можуть показувати тестові оголошення Google, які також передбачають обробку даних Google.",
-          "Обробка за згодою спирається на статтю 6(1)(a) GDPR і, де потрібно, §25(1) TDDDG. Необхідне керування згодою та пропорційна безпека мають власну застосовну підставу. Неперсоналізована чи обмежена реклама не є автоматично анонімною або звільненою від вимог доступу до пристрою. Якщо дозволеного режиму немає, запит/показ пропускається. Загальний перемикач приватності не обіцяє гру без реклами, але рекламний вибір ніколи не вмикає Analytics чи звіти. Персоналізована реклама залишається вимкненою, доки ви не дозволите її в повідомленні про рекламну приватність; цей вибір можна переглянути будь-коли. Позначка 13+ не доводить повноліття.",
+          "Обробка за згодою спирається на статтю 6(1)(a) GDPR і, де потрібно, §25(1) TDDDG. Необхідне керування згодою та пропорційна безпека мають власну застосовну підставу. Неперсоналізована чи обмежена реклама не є автоматично анонімною або звільненою від вимог доступу до пристрою. Якщо дозволеного режиму немає, запит/показ пропускається. Загальний перемикач приватності не обіцяє гру без реклами, але рекламний вибір ніколи не вмикає Analytics чи звіти. Персоналізовану рекламу зараз вимкнено. Якщо майбутня версія запропонує її, це залежатиме від вашого вибору в повідомленні про рекламну приватність, який можна переглянути будь-коли. Позначка 13+ не доводить повноліття.",
           "Google може вести записи про доставку реклами, покази, вимірювання, протидію шахрайству та доходи окремо від добровільної ігрової аналітики. Рекламний сервіс може обробляти ці дані навіть із вимкненою ігровою аналітикою. Дивіться <a href=\"https://policies.google.com/technologies/ads?hl=uk\">інформацію Google про приватність реклами</a> та <a href=\"https://developers.google.com/admob/android/privacy/play-data-disclosure\">опис обробки даних Google Mobile Ads SDK</a>."
         ]
       },
@@ -593,7 +593,7 @@
         ]
       }
     ],
-    "revision": "2026-12-01.public-policy-14-ads-only",
+    "revision": "2026-12-01.public-policy-15-ads-only",
     "dateISO": "2026-12-01"
   }
 }
