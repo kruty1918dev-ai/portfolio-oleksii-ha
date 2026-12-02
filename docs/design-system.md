@@ -6,10 +6,10 @@ same visual system. A page cannot select a different theme. Historical project
 
 ## Foundation
 
-Forest background `#142a23`, slightly lighter panels `#1b342b`, cream text
-`#f2efdf`, sage secondary text `#b7c7bb`, warm accents `#d9bd86`, and quiet
-`#365044` separators. Georgia supplies editorial headings; the system sans-serif
-supplies readable body copy and controls. All assets are local.
+Neutral near-black background `#101010`, off-white text `#e8e6e2`, grey secondary
+text `#96928b` and `#262626` hairline separators. There is no accent colour and no
+decorative imagery; the system sans-serif supplies headings, body copy and
+controls. All assets are local.
 
 The common header presents the studio identity, Home / Projects / About,
 language links and a contact route. The same footer exposes game navigation,

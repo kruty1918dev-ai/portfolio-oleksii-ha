@@ -1,8 +1,9 @@
 # Kruty1918 Games — Oleksiy Havryliuk
 
 The independent game developer website at https://oleksiy-havryliuk.de.
-All pages share the same forest palette, typography, navigation, spacing and
-footer. Project imagery keeps each game recognizable within that common frame.
+All pages share the same dark neutral palette, typography, navigation, spacing and
+footer. The design is deliberately minimal: plain text, thin separators and real
+project imagery instead of decoration.
 Kruty1918 Games is a personal trading name, not a separate registered company.
 
 ## Build and preview
@@ -28,9 +29,9 @@ example `/about/uk` and `/quiet-camp/privacy/de`.
 
 | Route | Content |
 |---|---|
-| `/` | Developer introduction, selected games and contacts |
+| `/` | Developer introduction, the game catalogue and contacts |
 | `/games` | Game catalogue |
-| `/portfolio` | Games, tools and experiments |
+| `/portfolio` | Tools and experiments |
 | `/about` | Portrait, biography, project context and contacts |
 | `/quiet-camp` | Quiet Camp scenes and project links |
 | `/moyva` | World-generation prototype and contribution |
