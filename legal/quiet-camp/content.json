@@ -8,7 +8,7 @@
     "languages": "Policy language",
     "toc": "On this page",
     "updated": "Last updated",
-    "date": "1 December 2026",
+    "date": "8 December 2026",
     "contact": "Privacy contact",
     "status": "",
     "noticeTitle": "",
@@ -105,7 +105,7 @@
         "id": "analytics",
         "title": "Optional gameplay analytics",
         "paragraphs": [
-          "Google Analytics for Firebase is optional and off by default. If you allow it, the game sends bounded events about level starts/results, failed attempts, hints, active time, grouped UI choices, performance bands and permitted advertising/reward stages to help improve difficulty, controls and stability. The first-level invitation is not itself consent; play before consent is not buffered for later backfilling. Declining has no gameplay penalty or reward.",
+          "Google Analytics for Firebase is optional and off by default. If you allow it, the game sends bounded events about level starts/results, failed attempts, hints, active time, grouped UI choices, performance bands and permitted advertising/reward stages to help improve difficulty, controls and stability. These events also include tutorial progress (which guidance was shown and which step was actually completed), screen usage time in coarse bands, the device operating-system language and a coarse country region taken from the operating-system locale - never GPS coordinates, IP-based geolocation or a precise location. The first-level invitation is not itself consent; play before consent is not buffered for later backfilling. Declining has no gameplay penalty or reward.",
           "The SDK can also process app-instance/installation and session identifiers, app/device/OS information and automatic engagement events. Network requests involve an IP address. These records can be pseudonymous personal data, not guaranteed anonymous statistics. Our game-event parameters do not include your email, name, Firebase account UID, save contents, GPS or raw touch recordings. See <a href=\"https://firebase.google.com/support/privacy\">Firebase privacy information</a>.",
           "The basis for optional Analytics is separate consent under Article 6(1)(a) GDPR and, where required, §25(1) TDDDG. Change or withdraw it in the main menu → Settings → Privacy. The game stops creating authorized new Analytics events and requests collection-off and a local SDK reset. Previously created or transmitted events may appear later in provider reports; withdrawal does not retroactively erase them. If events appear to continue, contact the privacy address with the app version and approximate time. Advertising consent, Google sign-in never substitute for this Analytics choice.",
           "No separate Firestore, Aptabase or developer aggregate-statistics endpoint is connected. Analytics consent does not enable one. In supported versions Firebase Remote Config can fetch bounded advertising-policy settings only while both Analytics and advertising permissions allow it; otherwise local defaults apply. Such a fetch involves Firebase technical installation/connection data, not an extra save upload."
@@ -195,7 +195,7 @@
         ]
       }
     ],
-    "revision": "2026-12-01.public-policy-15-ads-only",
+    "revision": "2026-12-08.public-policy-16-analytics-detail",
     "dateISO": "2026-12-01"
   },
   "de": {
@@ -207,7 +207,7 @@
     "languages": "Sprache der Erklärung",
     "toc": "In dieser Erklärung",
     "updated": "Zuletzt aktualisiert",
-    "date": "1. Dezember 2026",
+    "date": "8. Dezember 2026",
     "contact": "Datenschutzkontakt",
     "status": "",
     "noticeTitle": "",
@@ -304,7 +304,7 @@
         "id": "analytics",
         "title": "Optionale Spielanalyse",
         "paragraphs": [
-          "Google Analytics for Firebase ist freiwillig und standardmäßig ausgeschaltet. Nach deiner Erlaubnis sendet das Spiel begrenzte Ereignisse zu Levelstart/-ergebnis, Fehlversuchen, Hinweisen, aktiver Zeit, gruppierten Oberflächenaktionen, Leistungsbereichen und erlaubten Werbe-/Belohnungsphasen. Damit werden Schwierigkeit, Bedienung und Stabilität verbessert. Die Einladung nach Level eins ist keine Einwilligung; Spielen vor der Erlaubnis wird nicht zur späteren Nachsendung gepuffert. Ablehnung bringt weder Nachteil noch Belohnung.",
+          "Google Analytics for Firebase ist freiwillig und standardmäßig ausgeschaltet. Nach deiner Erlaubnis sendet das Spiel begrenzte Ereignisse zu Levelstart/-ergebnis, Fehlversuchen, Hinweisen, aktiver Zeit, gruppierten Oberflächenaktionen, Leistungsbereichen und erlaubten Werbe-/Belohnungsphasen. Damit werden Schwierigkeit, Bedienung und Stabilität verbessert. Die Ereignisse umfassen außerdem den Lernfortschritt (welche Hilfestellung gezeigt und welcher Schritt tatsächlich abgeschlossen wurde), die Bildschirmnutzungszeit in groben Bereichen, die Sprache des Betriebssystems und eine grobe Länderregion aus dem Gebietsschema des Betriebssystems - niemals GPS-Koordinaten, IP-basierte Geolokalisierung oder einen genauen Standort. Die Einladung nach Level eins ist keine Einwilligung; Spielen vor der Erlaubnis wird nicht zur späteren Nachsendung gepuffert. Ablehnung bringt weder Nachteil noch Belohnung.",
           "Das SDK kann zusätzlich App-Instanz-/Installations- und Sitzungskennungen, App-/Geräte-/Betriebssystemdaten und automatische Aktivitätsereignisse verarbeiten. Netzwerkanfragen beinhalten eine IP-Adresse. Dies können pseudonyme personenbezogene Daten sein, keine garantiert anonymen Statistiken. Eigene Spielereignisparameter enthalten weder E-Mail, Namen, Firebase-Konto-UID, Spielstandinhalte, GPS noch rohe Berührungsaufzeichnungen. Siehe <a href=\"https://firebase.google.com/support/privacy\">Firebase-Datenschutzinformationen</a>.",
           "Grundlage ist eine eigene Einwilligung nach Art. 6 Abs. 1 lit. a DSGVO und gegebenenfalls §25 Abs. 1 TDDDG. Ändern oder widerrufen: Hauptmenü → Einstellungen → Datenschutz. Das Spiel beendet neue autorisierte Analytics-Ereignisse und fordert deaktivierte Erfassung sowie einen lokalen SDK-Reset an. Zuvor erzeugte oder übertragene Ereignisse können später in Anbieterberichten erscheinen; der Widerruf löscht sie nicht rückwirkend. Falls Ereignisse weiterzugehen scheinen, melde Spielversion und ungefähre Zeit an die Datenschutzadresse. Werbeeinwilligung, Google-Anmeldung ersetzen diese Entscheidung nicht.",
           "Ein separater Firestore-, Aptabase- oder Entwickler-Endpunkt für aggregierte Statistiken ist nicht verbunden. Analytics aktiviert keinen solchen Dienst. Unterstützte Versionen können über Firebase Remote Config begrenzte Werberichtlinien abrufen, nur bei erlaubter Analytics und Werbung; sonst gelten lokale Vorgaben. Der Abruf verarbeitet technische Firebase-Installations-/Verbindungsdaten, keinen zusätzlichen Spielstandupload."
@@ -394,7 +394,7 @@
         ]
       }
     ],
-    "revision": "2026-12-01.public-policy-15-ads-only",
+    "revision": "2026-12-08.public-policy-16-analytics-detail",
     "dateISO": "2026-12-01"
   },
   "uk": {
@@ -406,7 +406,7 @@
     "languages": "Мова політики",
     "toc": "У цьому документі",
     "updated": "Останнє оновлення",
-    "date": "1 грудня 2026 року",
+    "date": "8 грудня 2026 року",
     "contact": "Контакт із питань приватності",
     "status": "",
     "noticeTitle": "",
@@ -503,7 +503,7 @@
         "id": "analytics",
         "title": "Необов’язкова аналітика гри",
         "paragraphs": [
-          "Google Analytics for Firebase добровільна й типово вимкнена. Після дозволу гра надсилає обмежені події про початок/результат рівня, невдалі спроби, підказки, активний час, узагальнені дії інтерфейсу, категорії продуктивності та дозволені етапи реклами/винагород. Це допомагає поліпшувати складність, керування й стабільність. Запрошення після першого рівня не є згодою; гра до дозволу не буферизується для пізнішого надсилання. За відмову немає штрафу чи винагороди.",
+          "Google Analytics for Firebase добровільна й типово вимкнена. Після дозволу гра надсилає обмежені події про початок/результат рівня, невдалі спроби, підказки, активний час, узагальнені дії інтерфейсу, категорії продуктивності та дозволені етапи реклами/винагород. Це допомагає поліпшувати складність, керування й стабільність. Події також містять перебіг навчання (яку підказку показано й який крок справді виконано), час використання екранів у грубих смугах, мову операційної системи пристрою та грубий регіон країни з локалі операційної системи - ніколи не координати GPS, не геолокацію за IP і не точне місцезнаходження. Запрошення після першого рівня не є згодою; гра до дозволу не буферизується для пізнішого надсилання. За відмову немає штрафу чи винагороди.",
           "SDK також може обробляти ідентифікатори екземпляра/встановлення й сесії, дані застосунку/пристрою/ОС та автоматичні події активності. Мережеві запити передають IP. Це можуть бути псевдонімні персональні дані, а не гарантовано анонімна статистика. Наші параметри ігрових подій не містять email, імені, Firebase UID акаунта, вмісту збережень, GPS або сирих записів дотиків. Докладніше — <a href=\"https://firebase.google.com/support/privacy\">приватність Firebase</a>.",
           "Підстава Analytics — окрема згода за статтею 6(1)(a) GDPR і, де потрібно, §25(1) TDDDG. Змінити чи відкликати її можна в головному меню → Налаштування → Приватність. Гра припиняє створення нових дозволених подій та запитує вимкнення збору й локальне скидання SDK. Раніше створені або передані події можуть з’явитися у звітах пізніше; відкликання їх заднім числом не видаляє. Якщо події, здається, продовжуються, повідомте версію гри та приблизний час на адресу приватності. Рекламна згода, Google-вхід не замінюють цього вибору.",
           "Окремі Firestore, Aptabase чи сервер агрегованої статистики розробника не підключені. Згода Analytics їх не вмикає. У підтримуваних версіях Firebase Remote Config може отримувати обмежені рекламні налаштування лише за дозволених Analytics і реклами; інакше діють локальні значення. Запит використовує технічні дані встановлення/з’єднання Firebase, а не додаткове завантаження збережень."
@@ -593,7 +593,7 @@
         ]
       }
     ],
-    "revision": "2026-12-01.public-policy-15-ads-only",
+    "revision": "2026-12-08.public-policy-16-analytics-detail",
     "dateISO": "2026-12-01"
   }
 }
