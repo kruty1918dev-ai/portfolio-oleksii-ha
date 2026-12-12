@@ -1,10 +1,10 @@
 {
-  "revision": "2026-12-08.public-policy-16-analytics-detail",
+  "revision": "2026-12-13.public-policy-17-ump-analytics",
   "gameResource": "QuietCamp/Assets/QuietCamp/Resources/QuietCamp/privacy_content.json",
   "bodySha256": {
-    "uk": "0c8565eebeb5af57ce806bce50924c97bc19305cb416af9090ec6e7a720fe67c",
-    "en": "4edfcb74e0832a223669a443f630d0266f905f397e181122422d624acc8633d1",
-    "de": "6666026c38dd6659dbc3bdc89c38669ce24189767fe4930cc60d4a88a5db675a"
+    "uk": "ff6508d23cfdae3a7a8b8eaf6cf332305dfabedb273c373bb54c4fa59afb8065",
+    "en": "746281243a46faf8095f4a9984776183eaf8c9690788a1a4e288aa7f3166bb60",
+    "de": "4ee64b1979473e7b7270a349dd985082b5248be4939e7e07e6776541cc10877d"
   },
   "status": "published policy text synchronized; native Android and service activation evidence remain separate"
 }

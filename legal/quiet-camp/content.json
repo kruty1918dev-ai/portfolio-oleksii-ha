@@ -8,7 +8,7 @@
     "languages": "Policy language",
     "toc": "On this page",
     "updated": "Last updated",
-    "date": "8 December 2026",
+    "date": "13 December 2026",
     "contact": "Privacy contact",
     "status": "",
     "noticeTitle": "",
@@ -77,7 +77,7 @@
           "This policy covers the Android game Quiet Camp (com.quietcamp.game), its optional account service and correspondence. The first screens explain privacy and offer Google sign-in or local play. Continuing acknowledges this information; it is not consent to Analytics, crash reporting or advertising tracking. No age, date of birth or identity document is requested in this entry flow.",
           "The campaign has 100 levels. Attempts and retries are free: there is no lives counter or regeneration gate. Optional rewarded advertising provides one hint token, not permission to play. Refusing Analytics, crash reporting, account sign-in or an optional video does not block ordinary local play.",
           "Quiet Camp is free to play. Advertising is the only current source of in-game monetization. The current game offers no Pro plan, subscriptions, or in-app purchases and does not collect payment details.",
-          "For privacy controls, return to the main menu → Settings → Privacy. Settings during an active level are shorter and do not contain account/privacy controls. Newer versions may offer Analytics once after the first successful level; skipping or declining has no penalty. Available features depend on the installed version and service availability."
+          "For privacy controls, return to the main menu → Settings → Privacy. Settings during an active level are shorter and do not contain account/privacy controls. Google’s consent form (UMP) may include a separate analytics choice. The game no longer asks again after the first win. Older versions may still show this invitation."
         ]
       },
       {
@@ -92,7 +92,7 @@
         "id": "local",
         "title": "Progress, settings and your account",
         "paragraphs": [
-          "The device stores progress, tent arrangements, album, tutorial state, earned resources, language/audio/display settings, privacy choices and document receipts. A local flag remembers whether the optional Analytics invitation has been shown; it is not consent or a cloud-progress field. Advertising frequency limits and hint use are also stored locally. Earlier saves may contain legacy age or lives fields; they do not establish age or require a lives gate. Platform backups, recovery copies and SDK files have separate lifecycles.",
+          "The device stores progress, tent arrangements, album, tutorial state, earned resources, language/audio/display settings, privacy choices and document receipts. Advertising frequency limits and hint use are also stored locally. Earlier saves may contain legacy age or lives fields; they do not establish age or require a lives gate. Platform backups, recovery copies and SDK files have separate lifecycles.",
           "Local play does not create an anonymous cloud account or upload a save. Optional Google sign-in uses Firebase Authentication and connects the same profile in the game and the <a href=\"https://quietcamp-access.oleksiy-havryliuk.workers.dev/v1/cloud/account?lang=en\">account area</a>. The service stores a Firebase user ID, provider-supplied name/email where present, editable camper name, provider and account/save timestamps. It does not receive your Google password. A first website sign-in can create a profile without a game save.",
           "Cloud synchronization carries progress, arrangements, album, tutorial/story state, earned resources and reward-use state. It excludes device settings, privacy choices and store/access credentials. Offline changes remain local. Conflicting changes on two devices require a choice; matching email addresses do not merge identities. Linking local progress refuses an identity with an existing profile rather than overwriting it. Optional local account reminders do not upload progress.",
           "Only Google is offered for new sign-in or linking. Facebook sign-in/linking is paused and no Facebook button is offered. Historical Facebook identifiers and sessions may remain to preserve an existing profile or handle verified deletion; contact the privacy address if that account cannot be accessed. Apple and X sign-in are not offered.",
@@ -105,7 +105,8 @@
         "id": "analytics",
         "title": "Optional gameplay analytics",
         "paragraphs": [
-          "Google Analytics for Firebase is optional and off by default. If you allow it, the game sends bounded events about level starts/results, failed attempts, hints, active time, grouped UI choices, performance bands and permitted advertising/reward stages to help improve difficulty, controls and stability. These events also include tutorial progress (which guidance was shown and which step was actually completed), screen usage time in coarse bands, the device operating-system language and a coarse country region taken from the operating-system locale - never GPS coordinates, IP-based geolocation or a precise location. The first-level invitation is not itself consent; play before consent is not buffered for later backfilling. Declining has no gameplay penalty or reward.",
+          "Google Analytics for Firebase is optional and off by default. If you allow it, the game sends bounded events about level starts/results, failed attempts, hints, active time, grouped UI choices, performance bands and permitted advertising/reward stages to help improve difficulty, controls and stability. These events also include tutorial progress (which guidance was shown and which step was actually completed), screen usage time in coarse bands, the device operating-system language and a coarse country region taken from the operating-system locale - never GPS coordinates, IP-based geolocation or a precise location. Play before consent is not buffered for later backfilling. Declining has no gameplay penalty or reward.",
+          "You can consent specifically to analytics in Google’s form or in game settings. Automatic activation from the form requires a current grant for analytics storage (analytics_storage). Ad permission alone, closing a form or a missing signal cannot grant this choice. Refusing analytics in Google’s form blocks collection. Switching it off in the game takes priority on this device until you change your choice. You can reopen Google’s form under Privacy when Google makes it available.",
           "The SDK can also process app-instance/installation and session identifiers, app/device/OS information and automatic engagement events. Network requests involve an IP address. These records can be pseudonymous personal data, not guaranteed anonymous statistics. Our game-event parameters do not include your email, name, Firebase account UID, save contents, GPS or raw touch recordings. See <a href=\"https://firebase.google.com/support/privacy\">Firebase privacy information</a>.",
           "The basis for optional Analytics is separate consent under Article 6(1)(a) GDPR and, where required, §25(1) TDDDG. Change or withdraw it in the main menu → Settings → Privacy. The game stops creating authorized new Analytics events and requests collection-off and a local SDK reset. Previously created or transmitted events may appear later in provider reports; withdrawal does not retroactively erase them. If events appear to continue, contact the privacy address with the app version and approximate time. Advertising consent, Google sign-in never substitute for this Analytics choice.",
           "No separate Firestore, Aptabase or developer aggregate-statistics endpoint is connected. Analytics consent does not enable one. In supported versions Firebase Remote Config can fetch bounded advertising-policy settings only while both Analytics and advertising permissions allow it; otherwise local defaults apply. Such a fetch involves Firebase technical installation/connection data, not an extra save upload."
@@ -195,7 +196,7 @@
         ]
       }
     ],
-    "revision": "2026-12-08.public-policy-16-analytics-detail",
+    "revision": "2026-12-13.public-policy-17-ump-analytics",
     "dateISO": "2026-12-01"
   },
   "de": {
@@ -207,7 +208,7 @@
     "languages": "Sprache der Erklärung",
     "toc": "In dieser Erklärung",
     "updated": "Zuletzt aktualisiert",
-    "date": "8. Dezember 2026",
+    "date": "13. Dezember 2026",
     "contact": "Datenschutzkontakt",
     "status": "",
     "noticeTitle": "",
@@ -276,7 +277,7 @@
           "Diese Erklärung gilt für das Android-Spiel Quiet Camp (com.quietcamp.game), den freiwilligen Kontodienst und Korrespondenz. Der Einstieg erklärt Datenschutz und bietet Google-Anmeldung oder lokales Spielen. Fortfahren bestätigt die Kenntnisnahme, nicht die Einwilligung in Analytics, Absturzberichte oder Werbetracking. Alter, Geburtsdatum oder Ausweis werden dabei nicht abgefragt.",
           "Die Kampagne umfasst 100 Level. Versuche und Wiederholungen sind kostenlos; es gibt keinen Lebenszähler und keine Regenerationssperre. Ein freiwilliges Werbevideo gewährt einen Hinweis-Token, keine Spielerlaubnis. Die Ablehnung von Analytics, Absturzberichten, Anmeldung oder Videos verhindert gewöhnliches lokales Spielen nicht.",
           "Quiet Camp ist kostenlos spielbar. Das Spiel finanziert sich derzeit ausschließlich durch Werbung. Die aktuelle Version bietet weder Pro noch Abonnements oder In-App-Käufe an und erhebt keine Zahlungsdaten.",
-          "Datenschutzentscheidungen: Hauptmenü → Einstellungen → Datenschutz. Die kürzeren Einstellungen eines laufenden Levels enthalten keine Konto-/Datenschutzsteuerung. Neuere Versionen können einmal nach dem ersten gewonnenen Level nach Analytics fragen; Überspringen und Ablehnen haben keinen Nachteil. Funktionen hängen von installierter Version und Dienstverfügbarkeit ab."
+          "Datenschutzentscheidungen: Hauptmenü → Einstellungen → Datenschutz. Die kürzeren Einstellungen eines laufenden Levels enthalten keine Konto-/Datenschutzsteuerung. Das Google-Formular (UMP) kann eine eigene Auswahl für Analytics enthalten. Nach dem ersten Sieg fragt das Spiel nicht erneut. Ältere Versionen können diese Einladung noch anzeigen."
         ]
       },
       {
@@ -291,7 +292,7 @@
         "id": "local",
         "title": "Fortschritt, Einstellungen und Konto",
         "paragraphs": [
-          "Das Gerät speichert Fortschritt, Zeltanordnungen, Album, Tutorial, verdiente Ressourcen, Sprach-/Ton-/Anzeigeeinstellungen, Datenschutzentscheidungen und Dokumentnachweise. Ein lokaler Merker hält fest, ob die Analytics-Einladung gezeigt wurde; er ist keine Einwilligung und kein Cloud-Fortschrittsfeld. Werbehäufigkeit und Hinweisnutzung werden ebenfalls lokal gespeichert. Ältere Spielstände können Alters-/Lebensfelder enthalten; sie belegen kein Alter und verlangen keine Lebenssperre. Plattformsicherungen, Wiederherstellungskopien und SDK-Dateien haben eigene Lebenszyklen.",
+          "Das Gerät speichert Fortschritt, Zeltanordnungen, Album, Tutorial, verdiente Ressourcen, Sprach-/Ton-/Anzeigeeinstellungen, Datenschutzentscheidungen und Dokumentnachweise. Werbehäufigkeit und Hinweisnutzung werden ebenfalls lokal gespeichert. Ältere Spielstände können Alters-/Lebensfelder enthalten; sie belegen kein Alter und verlangen keine Lebenssperre. Plattformsicherungen, Wiederherstellungskopien und SDK-Dateien haben eigene Lebenszyklen.",
           "Lokales Spielen erstellt kein anonymes Cloud-Konto und lädt keinen Spielstand hoch. Die freiwillige Google-Anmeldung mit Firebase Authentication verbindet dasselbe Profil im Spiel und im <a href=\"https://quietcamp-access.oleksiy-havryliuk.workers.dev/v1/cloud/account?lang=de\">Kontobereich</a>. Gespeichert werden Firebase-UID, gegebenenfalls vom Anbieter gelieferter Name/E-Mail, bearbeitbarer Campername, Anbieter und Konto-/Speicherzeiten. Dein Google-Passwort erhält der Dienst nicht. Die erste Website-Anmeldung kann ein Profil ohne Spielstand erstellen.",
           "Die Cloud synchronisiert Fortschritt, Anordnungen, Album, Tutorial/Geschichte, verdiente Ressourcen und Belohnungsnutzung. Geräteeinstellungen, Datenschutzentscheidungen sowie Store-/Zugangsnachweise sind ausgeschlossen. Offline-Änderungen bleiben lokal. Konflikte zweier Geräte erfordern eine Auswahl; gleiche E-Mail-Adressen führen Identitäten nicht zusammen. Die Verknüpfung lokalen Fortschritts lehnt eine Identität mit vorhandenem Profil ab, statt es zu überschreiben. Freiwillige lokale Kontoerinnerungen laden keinen Fortschritt hoch.",
           "Neue Anmeldung und Verknüpfung werden nur mit Google angeboten. Facebook-Anmeldung/-Verknüpfung ist ausgesetzt; es gibt keine Facebook-Schaltfläche. Frühere Facebook-Kennungen und Sitzungen können zur Erhaltung eines Profils oder überprüften Löschung bestehen bleiben. Bei fehlendem Zugang hilft die Datenschutzadresse. Apple und X werden nicht angeboten.",
@@ -304,7 +305,8 @@
         "id": "analytics",
         "title": "Optionale Spielanalyse",
         "paragraphs": [
-          "Google Analytics for Firebase ist freiwillig und standardmäßig ausgeschaltet. Nach deiner Erlaubnis sendet das Spiel begrenzte Ereignisse zu Levelstart/-ergebnis, Fehlversuchen, Hinweisen, aktiver Zeit, gruppierten Oberflächenaktionen, Leistungsbereichen und erlaubten Werbe-/Belohnungsphasen. Damit werden Schwierigkeit, Bedienung und Stabilität verbessert. Die Ereignisse umfassen außerdem den Lernfortschritt (welche Hilfestellung gezeigt und welcher Schritt tatsächlich abgeschlossen wurde), die Bildschirmnutzungszeit in groben Bereichen, die Sprache des Betriebssystems und eine grobe Länderregion aus dem Gebietsschema des Betriebssystems - niemals GPS-Koordinaten, IP-basierte Geolokalisierung oder einen genauen Standort. Die Einladung nach Level eins ist keine Einwilligung; Spielen vor der Erlaubnis wird nicht zur späteren Nachsendung gepuffert. Ablehnung bringt weder Nachteil noch Belohnung.",
+          "Google Analytics for Firebase ist freiwillig und standardmäßig ausgeschaltet. Nach deiner Erlaubnis sendet das Spiel begrenzte Ereignisse zu Levelstart/-ergebnis, Fehlversuchen, Hinweisen, aktiver Zeit, gruppierten Oberflächenaktionen, Leistungsbereichen und erlaubten Werbe-/Belohnungsphasen. Damit werden Schwierigkeit, Bedienung und Stabilität verbessert. Die Ereignisse umfassen außerdem den Lernfortschritt (welche Hilfestellung gezeigt und welcher Schritt tatsächlich abgeschlossen wurde), die Bildschirmnutzungszeit in groben Bereichen, die Sprache des Betriebssystems und eine grobe Länderregion aus dem Gebietsschema des Betriebssystems - niemals GPS-Koordinaten, IP-basierte Geolokalisierung oder einen genauen Standort. Spielen vor der Erlaubnis wird nicht zur späteren Nachsendung gepuffert. Ablehnung bringt weder Nachteil noch Belohnung.",
+          "Du kannst Analytics im Google-Formular oder in den Spieleinstellungen ausdrücklich erlauben. Die automatische Aktivierung über das Formular erfordert eine aktuelle Einwilligung für Analytics-Speicher (analytics_storage). Eine Werbeeinwilligung allein, das Schließen des Formulars oder ein fehlendes Signal reichen dafür nicht aus. Eine Ablehnung bei Google sperrt die Erfassung. Ausschalten im Spiel hat auf diesem Gerät Vorrang, bis du deine Auswahl änderst. Unter Datenschutz kannst du das Formular erneut öffnen, wenn Google es anbietet.",
           "Das SDK kann zusätzlich App-Instanz-/Installations- und Sitzungskennungen, App-/Geräte-/Betriebssystemdaten und automatische Aktivitätsereignisse verarbeiten. Netzwerkanfragen beinhalten eine IP-Adresse. Dies können pseudonyme personenbezogene Daten sein, keine garantiert anonymen Statistiken. Eigene Spielereignisparameter enthalten weder E-Mail, Namen, Firebase-Konto-UID, Spielstandinhalte, GPS noch rohe Berührungsaufzeichnungen. Siehe <a href=\"https://firebase.google.com/support/privacy\">Firebase-Datenschutzinformationen</a>.",
           "Grundlage ist eine eigene Einwilligung nach Art. 6 Abs. 1 lit. a DSGVO und gegebenenfalls §25 Abs. 1 TDDDG. Ändern oder widerrufen: Hauptmenü → Einstellungen → Datenschutz. Das Spiel beendet neue autorisierte Analytics-Ereignisse und fordert deaktivierte Erfassung sowie einen lokalen SDK-Reset an. Zuvor erzeugte oder übertragene Ereignisse können später in Anbieterberichten erscheinen; der Widerruf löscht sie nicht rückwirkend. Falls Ereignisse weiterzugehen scheinen, melde Spielversion und ungefähre Zeit an die Datenschutzadresse. Werbeeinwilligung, Google-Anmeldung ersetzen diese Entscheidung nicht.",
           "Ein separater Firestore-, Aptabase- oder Entwickler-Endpunkt für aggregierte Statistiken ist nicht verbunden. Analytics aktiviert keinen solchen Dienst. Unterstützte Versionen können über Firebase Remote Config begrenzte Werberichtlinien abrufen, nur bei erlaubter Analytics und Werbung; sonst gelten lokale Vorgaben. Der Abruf verarbeitet technische Firebase-Installations-/Verbindungsdaten, keinen zusätzlichen Spielstandupload."
@@ -394,7 +396,7 @@
         ]
       }
     ],
-    "revision": "2026-12-08.public-policy-16-analytics-detail",
+    "revision": "2026-12-13.public-policy-17-ump-analytics",
     "dateISO": "2026-12-01"
   },
   "uk": {
@@ -406,7 +408,7 @@
     "languages": "Мова політики",
     "toc": "У цьому документі",
     "updated": "Останнє оновлення",
-    "date": "8 грудня 2026 року",
+    "date": "13 грудня 2026 року",
     "contact": "Контакт із питань приватності",
     "status": "",
     "noticeTitle": "",
@@ -475,7 +477,7 @@
           "Політика охоплює Android-гру Quiet Camp (com.quietcamp.game), добровільний сервіс акаунтів і листування. Перші екрани пояснюють приватність та пропонують Google-вхід або локальну гру. Продовження підтверджує ознайомлення, а не згоду на Analytics, звіти про збої чи рекламне відстеження. Цей початковий процес не запитує вік, дату народження або документ.",
           "Кампанія має 100 рівнів. Спроби й повторення безкоштовні: немає лічильника життів або очікування відновлення. Добровільне рекламне відео дає один жетон підказки, а не дозвіл грати. Відмова від Analytics, звітів, входу або відео не блокує звичайну локальну гру.",
           "У Quiet Camp можна грати безкоштовно. Єдине джерело монетизації в грі зараз — реклама. У поточній версії немає Pro, підписок і внутрішньоігрових покупок. Гра не збирає платіжні реквізити.",
-          "Щоб змінити приватність, поверніться в головне меню → Налаштування → Приватність. Налаштування активного рівня скорочені й не містять акаунта/приватності. Новіші версії можуть один раз запропонувати Analytics після першої перемоги; пропуск чи відмова не мають штрафу. Функції залежать від установленої версії та доступності сервісів."
+          "Щоб змінити приватність, поверніться в головне меню → Налаштування → Приватність. Налаштування активного рівня скорочені й не містять акаунта/приватності. Якщо Google показує форму згоди (UMP), у ній може бути окремий вибір для аналітики. Після першої перемоги гра більше не запитує згоди. Старі версії можуть показати таке запрошення."
         ]
       },
       {
@@ -490,7 +492,7 @@
         "id": "local",
         "title": "Прогрес, налаштування та акаунт",
         "paragraphs": [
-          "На пристрої зберігаються прогрес, намети, альбом, навчання, зароблені ресурси, мова/звук/графіка, вибір приватності та квитанції документа. Локальна позначка пам’ятає показ запрошення Analytics: вона не є згодою і не входить до хмарного прогресу. Локально також зберігаються рекламні ліміти й використання підказок. Старі збереження можуть містити поля віку або життів; це не доказ віку й не вимога чекати на життя. Резервні копії платформи, відновлення та SDK-файли мають окремий життєвий цикл.",
+          "На пристрої зберігаються прогрес, намети, альбом, навчання, зароблені ресурси, мова/звук/графіка, вибір приватності та квитанції документа. Локально також зберігаються рекламні ліміти й використання підказок. Старі збереження можуть містити поля віку або життів; це не доказ віку й не вимога чекати на життя. Резервні копії платформи, відновлення та SDK-файли мають окремий життєвий цикл.",
           "Локальна гра не створює анонімного хмарного акаунта та не завантажує збереження. Добровільний Google-вхід через Firebase Authentication відкриває той самий профіль у грі й <a href=\"https://quietcamp-access.oleksiy-havryliuk.workers.dev/v1/cloud/account?lang=uk\">кабінеті</a>. Зберігаються Firebase UID, надані провайдером ім’я/email за наявності, редаговане ім’я гостя, провайдер і часові дані акаунта/збереження. Пароль Google сервіс не отримує. Перший вхід на сайті може створити профіль без ігрового збереження.",
           "Хмарна синхронізація переносить прогрес, розстановки, альбом, навчання/історію, зароблені ресурси й стан використаних винагород. Налаштування пристрою, вибір приватності, облікові дані магазину та доступу не входять до неї. Офлайн-зміни залишаються локальними. Конфлікт змін двох пристроїв потребує вибору; однакова пошта не об’єднує особи. Прив’язка локального прогресу відмовляє ідентичності з наявним профілем, а не перезаписує його. Добровільні локальні нагадування про акаунт не завантажують прогрес.",
           "Для нового входу й прив’язки пропонується лише Google. Facebook-вхід/прив’язку призупинено, кнопки Facebook немає. Історичні Facebook-ідентифікатори й сесії можуть залишатися для збереження профілю або перевіреного видалення; якщо доступу немає, зверніться на адресу приватності. Apple та X не пропонуються.",
@@ -503,7 +505,8 @@
         "id": "analytics",
         "title": "Необов’язкова аналітика гри",
         "paragraphs": [
-          "Google Analytics for Firebase добровільна й типово вимкнена. Після дозволу гра надсилає обмежені події про початок/результат рівня, невдалі спроби, підказки, активний час, узагальнені дії інтерфейсу, категорії продуктивності та дозволені етапи реклами/винагород. Це допомагає поліпшувати складність, керування й стабільність. Події також містять перебіг навчання (яку підказку показано й який крок справді виконано), час використання екранів у грубих смугах, мову операційної системи пристрою та грубий регіон країни з локалі операційної системи - ніколи не координати GPS, не геолокацію за IP і не точне місцезнаходження. Запрошення після першого рівня не є згодою; гра до дозволу не буферизується для пізнішого надсилання. За відмову немає штрафу чи винагороди.",
+          "Google Analytics for Firebase добровільна й типово вимкнена. Після дозволу гра надсилає обмежені події про початок/результат рівня, невдалі спроби, підказки, активний час, узагальнені дії інтерфейсу, категорії продуктивності та дозволені етапи реклами/винагород. Це допомагає поліпшувати складність, керування й стабільність. Події також містять перебіг навчання (яку підказку показано й який крок справді виконано), час використання екранів у грубих смугах, мову операційної системи пристрою та грубий регіон країни з локалі операційної системи - ніколи не координати GPS, не геолокацію за IP і не точне місцезнаходження. Гра до дозволу не буферизується для пізнішого надсилання. За відмову немає штрафу чи винагороди.",
+          "Гра враховує окрему згоду на аналітику у формі Google або в налаштуваннях гри. Для автоматичного ввімкнення з форми потрібен актуальний дозвіл на аналітику (analytics_storage). Сам дозвіл на рекламу, закриття форми або відсутність сигналу такого дозволу не дають. Відмова в Google блокує збір. Вимкнення в грі має пріоритет і діє на цьому пристрої, доки ви самі не зміните вибір. Параметри Google можна переглянути в розділі приватності, коли Google надає таку можливість.",
           "SDK також може обробляти ідентифікатори екземпляра/встановлення й сесії, дані застосунку/пристрою/ОС та автоматичні події активності. Мережеві запити передають IP. Це можуть бути псевдонімні персональні дані, а не гарантовано анонімна статистика. Наші параметри ігрових подій не містять email, імені, Firebase UID акаунта, вмісту збережень, GPS або сирих записів дотиків. Докладніше — <a href=\"https://firebase.google.com/support/privacy\">приватність Firebase</a>.",
           "Підстава Analytics — окрема згода за статтею 6(1)(a) GDPR і, де потрібно, §25(1) TDDDG. Змінити чи відкликати її можна в головному меню → Налаштування → Приватність. Гра припиняє створення нових дозволених подій та запитує вимкнення збору й локальне скидання SDK. Раніше створені або передані події можуть з’явитися у звітах пізніше; відкликання їх заднім числом не видаляє. Якщо події, здається, продовжуються, повідомте версію гри та приблизний час на адресу приватності. Рекламна згода, Google-вхід не замінюють цього вибору.",
           "Окремі Firestore, Aptabase чи сервер агрегованої статистики розробника не підключені. Згода Analytics їх не вмикає. У підтримуваних версіях Firebase Remote Config може отримувати обмежені рекламні налаштування лише за дозволених Analytics і реклами; інакше діють локальні значення. Запит використовує технічні дані встановлення/з’єднання Firebase, а не додаткове завантаження збережень."
@@ -593,7 +596,7 @@
         ]
       }
     ],
-    "revision": "2026-12-08.public-policy-16-analytics-detail",
+    "revision": "2026-12-13.public-policy-17-ump-analytics",
     "dateISO": "2026-12-01"
   }
 }
